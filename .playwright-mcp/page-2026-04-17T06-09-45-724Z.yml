@@ -1,0 +1,195 @@
+- generic [active] [ref=e1]:
+  - link "Saltar al contenido" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "iAN — Inteligencia Artificial para Negocios" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e7]
+        - generic [ref=e10]:
+          - generic [ref=e11]: iAN
+          - generic [ref=e12]: Inteligencia Artificial para Negocios
+      - navigation "Principal" [ref=e13]:
+        - link "Servicios" [ref=e14] [cursor=pointer]:
+          - /url: /servicios/
+        - link "Proceso" [ref=e15] [cursor=pointer]:
+          - /url: /proceso/
+        - link "IA Offline" [ref=e16] [cursor=pointer]:
+          - /url: /ia-offline/
+        - link "Cursos" [ref=e17] [cursor=pointer]:
+          - /url: /cursos/
+        - link "Blog" [ref=e18] [cursor=pointer]:
+          - /url: /blog/
+        - link "Contacto" [ref=e19] [cursor=pointer]:
+          - /url: /contacto/
+      - link "Agenda una llamada →" [ref=e21] [cursor=pointer]:
+        - /url: /contacto/
+    - text: →
+  - main [ref=e22]:
+    - generic [ref=e24]:
+      - generic [ref=e25]: Capacitación corporativa
+      - heading "Programas de IA hechos a tu industria, no genéricos." [level=1] [ref=e26]:
+        - text: Programas de IA
+        - emphasis [ref=e27]: hechos a tu industria
+        - text: ", no genéricos."
+      - paragraph [ref=e28]: Diseñamos tres niveles — básico, avanzado y ejecutivo — y los adaptamos al lenguaje, procesos y herramientas específicas de tu empresa. Los ejercicios son cosas que tu equipo hace de verdad en el trabajo.
+      - link "Solicitar propuesta →" [ref=e30] [cursor=pointer]:
+        - /url: /contacto/
+    - generic [ref=e32]:
+      - article [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e35]: BÁSICO
+          - generic [ref=e36]: 1 día o 3 sesiones · Colaboradores operativos
+        - generic [ref=e37]:
+          - heading "IA aplicada al puesto" [level=2] [ref=e38]
+          - paragraph [ref=e39]: Alfabetización real — no "qué es GPT", sino "cómo esto hace tu trabajo 40% más rápido".
+          - heading "Contenido" [level=3] [ref=e40]
+          - list [ref=e41]:
+            - listitem [ref=e42]: Qué es y qué no es la IA generativa en términos prácticos.
+            - listitem [ref=e43]: Ejercicios con Claude, Gemini y GPT con casos reales del puesto.
+            - listitem [ref=e44]: Redacción, resúmenes, correos, investigación, formatos y plantillas.
+            - listitem [ref=e45]: Límites, errores típicos y cuándo desconfiar de la respuesta.
+            - listitem [ref=e46]: Seguridad de información, políticas internas y buenas prácticas.
+      - article [ref=e47]:
+        - generic [ref=e48]:
+          - generic [ref=e49]: AVANZADO
+          - generic [ref=e50]: 4-6 semanas · Power-users y líderes operativos
+        - generic [ref=e51]:
+          - heading "Automatización e integración con IA" [level=2] [ref=e52]
+          - paragraph [ref=e53]: Para quienes quieren construir — no solo usar. Del prompting experto a agentes ligeros.
+          - heading "Contenido" [level=3] [ref=e54]
+          - list [ref=e55]:
+            - listitem [ref=e56]: "Prompting avanzado: estructura, contexto, técnicas de razonamiento."
+            - listitem [ref=e57]: Agentes ligeros con Custom GPTs, Gems, Projects y automatizaciones no-code.
+            - listitem [ref=e58]: Integración con Google Workspace, Microsoft 365, Notion y Slack.
+            - listitem [ref=e59]: Construcción de flows con Make, n8n y Zapier conectados a LLMs.
+            - listitem [ref=e60]: "Principios de RAG: cómo hacer que la IA use tu información interna."
+            - listitem [ref=e61]: "Medición: cómo saber si una automatización realmente ayuda."
+      - article [ref=e62]:
+        - generic [ref=e63]:
+          - generic [ref=e64]: EJECUTIVO
+          - generic [ref=e65]: 1-2 días ejecutivos · Dueños, CEO, C-level y directivos
+        - generic [ref=e66]:
+          - heading "IA como decisión estratégica" [level=2] [ref=e67]
+          - paragraph [ref=e68]: Sesiones diseñadas para quienes toman decisiones de adopción, presupuesto, riesgo y proveedores.
+          - heading "Contenido" [level=3] [ref=e69]
+          - list [ref=e70]:
+            - listitem [ref=e71]: Panorama honesto de la IA hoy — qué funciona, qué no, qué es ruido.
+            - listitem [ref=e72]: Cómo evaluar proveedores, modelos, SaaS y consultores (el chamuyómetro).
+            - listitem [ref=e73]: Gobernanza, riesgo regulatorio y compliance (NOM, LGPDPPSO, sectorial).
+            - listitem [ref=e74]: Cuándo IA offline, cuándo nube, cuándo híbrido.
+            - listitem [ref=e75]: Casos reales de implementaciones exitosas y fracasos documentados.
+            - listitem [ref=e76]: "Framework de priorización: qué automatizar primero y por qué."
+    - generic [ref=e78]:
+      - figure [ref=e79]:
+        - img "Instructor frente a un grupo en una sala iluminada con pizarra" [ref=e80]
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - generic [ref=e83]: Modalidad
+          - heading "Presencial, remoto o híbrido." [level=2] [ref=e84]
+        - list [ref=e85]:
+          - listitem [ref=e86]:
+            - strong [ref=e87]: Presencial
+            - text: en CDMX, Monterrey, Guadalajara y cualquier ciudad con vuelo directo. También en tus oficinas.
+          - listitem [ref=e88]:
+            - strong [ref=e89]: Remoto
+            - text: en vivo por Google Meet / Zoom / Teams, con ejercicios síncronos en salas virtuales.
+          - listitem [ref=e90]:
+            - strong [ref=e91]: Híbrido
+            - text: ": sesiones presenciales clave + remoto para alcance nacional."
+          - listitem [ref=e92]:
+            - strong [ref=e93]: "Idiomas:"
+            - text: español y inglés.
+          - listitem [ref=e94]:
+            - strong [ref=e95]: "Material:"
+            - text: playbooks, prompts y recursos quedan en tu Drive / SharePoint.
+          - listitem [ref=e96]:
+            - strong [ref=e97]: Certificado
+            - text: nominal de participación para cada asistente.
+    - generic [ref=e100]:
+      - generic [ref=e101]:
+        - heading "Dinos qué equipo quieres capacitar." [level=2] [ref=e102]
+        - paragraph [ref=e103]: En 48 horas te regresamos una propuesta con contenido adaptado a tu industria, calendario y costo.
+      - generic [ref=e104]:
+        - link "Solicitar propuesta →" [ref=e105] [cursor=pointer]:
+          - /url: /contacto/
+        - link "Ver el proceso" [ref=e106] [cursor=pointer]:
+          - /url: /proceso/
+  - contentinfo [ref=e107]:
+    - generic [ref=e108]:
+      - generic [ref=e109]:
+        - link "iAN — Inteligencia Artificial para Negocios" [ref=e110] [cursor=pointer]:
+          - /url: /
+          - img [ref=e112]
+          - generic [ref=e115]:
+            - generic [ref=e116]: iAN
+            - generic [ref=e117]: Inteligencia Artificial para Negocios
+        - paragraph [ref=e118]: Convertimos la IA en ventaja operativa. Consultoría, agentes e implementaciones a la medida para empresas en México y Latinoamérica.
+        - generic [ref=e119]: Agendas abiertas 2026
+      - generic [ref=e120]:
+        - heading "Servicios" [level=4] [ref=e121]
+        - list [ref=e122]:
+          - listitem [ref=e123]:
+            - link "Agentes de IA" [ref=e124] [cursor=pointer]:
+              - /url: /servicios/#agentes
+          - listitem [ref=e125]:
+            - link "Eficiencia con IA" [ref=e126] [cursor=pointer]:
+              - /url: /servicios/#eficiencia
+          - listitem [ref=e127]:
+            - link "Capacitación corporativa" [ref=e128] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e129]:
+            - link "IA Offline / On-Premise" [ref=e130] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e131]:
+            - link "Diagnóstico IA" [ref=e132] [cursor=pointer]:
+              - /url: /servicios/#auditoria
+      - generic [ref=e133]:
+        - heading "Empresa" [level=4] [ref=e134]
+        - list [ref=e135]:
+          - listitem [ref=e136]:
+            - link "Servicios" [ref=e137] [cursor=pointer]:
+              - /url: /servicios/
+          - listitem [ref=e138]:
+            - link "Proceso" [ref=e139] [cursor=pointer]:
+              - /url: /proceso/
+          - listitem [ref=e140]:
+            - link "IA Offline" [ref=e141] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e142]:
+            - link "Cursos" [ref=e143] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e144]:
+            - link "Blog" [ref=e145] [cursor=pointer]:
+              - /url: /blog/
+          - listitem [ref=e146]:
+            - link "Contacto" [ref=e147] [cursor=pointer]:
+              - /url: /contacto/
+      - generic [ref=e148]:
+        - heading "Contacto" [level=4] [ref=e149]
+        - list [ref=e150]:
+          - listitem [ref=e151]:
+            - link "hola@inteligenciaartificialparanegocios.com" [ref=e152] [cursor=pointer]:
+              - /url: mailto:hola@inteligenciaartificialparanegocios.com
+          - listitem [ref=e153]:
+            - link "Agenda una llamada" [ref=e154] [cursor=pointer]:
+              - /url: /contacto/
+          - listitem [ref=e155]:
+            - link "Datasilo →" [ref=e156] [cursor=pointer]:
+              - /url: https://datasilo.mx
+    - generic [ref=e157]:
+      - paragraph [ref=e158]: © 2026 Inteligencia Artificial para Negocios. Todos los derechos reservados.
+      - paragraph [ref=e159]: Ciudad de México · México
+  - generic [ref=e162]:
+    - button "Menu" [ref=e163]:
+      - img [ref=e165]
+      - generic: Menu
+    - button "Inspect" [ref=e169]:
+      - img [ref=e171]
+      - generic: Inspect
+    - button "Audit" [ref=e173]:
+      - img [ref=e175]
+      - generic: Audit
+    - button "Settings" [ref=e178]:
+      - img [ref=e180]
+      - generic: Settings

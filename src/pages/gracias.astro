@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Gracias — recibimos tu mensaje"
+  description="Recibimos tu mensaje. Te contactamos en menos de un día hábil."
+  noindex={true}
+>
+  <section class="ty grain mesh-bg">
+    <div class="container-x inner">
+      <span class="eyebrow">✓ Recibido</span>
+      <h1>Gracias. Recibimos tu mensaje.</h1>
+      <p class="lede">Te contactamos en menos de un día hábil para agendar la llamada exploratoria. Mientras tanto, si quieres ir entrando en contexto:</p>
+      <div class="ctas">
+        <a href="/proceso/" class="btn btn-primary btn-arrow">Ver nuestro proceso</a>
+        <a href="/blog/" class="btn btn-ghost">Leer el blog</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .ty { padding-block: clamp(4rem, 10vw, 8rem); }
+  .inner { max-width: 640px; display: flex; flex-direction: column; gap: 1rem; }
+  .inner h1 { font-size: var(--step-5); font-weight: 640; letter-spacing: -0.035em; line-height: 1.05; }
+  .lede { color: var(--text-2); font-size: var(--step-1); line-height: 1.5; max-width: 48ch; }
+  .ctas { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; }
+</style>

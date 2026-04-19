@@ -1,0 +1,80 @@
+---
+interface Props {
+  eyebrow?: string;
+  title: string;
+  subtitle?: string;
+  primaryCta?: { label: string; href: string };
+  secondaryCta?: { label: string; href: string };
+  align?: 'left' | 'center';
+}
+const {
+  eyebrow,
+  title,
+  subtitle,
+  primaryCta,
+  secondaryCta,
+  align = 'left',
+} = Astro.props;
+---
+
+<section class={`hero grain mesh-bg ${align}`}>
+  <div class="container-x hero-inner">
+    {eyebrow && <span class="eyebrow reveal">{eyebrow}</span>}
+    <h1 class="title reveal" set:html={title} />
+    {subtitle && <p class="sub reveal" set:html={subtitle} />}
+    {(primaryCta || secondaryCta) && (
+      <div class="ctas reveal">
+        {primaryCta && (
+          <a href={primaryCta.href} class="btn btn-primary btn-arrow">{primaryCta.label}</a>
+        )}
+        {secondaryCta && (
+          <a href={secondaryCta.href} class="btn btn-ghost">{secondaryCta.label}</a>
+        )}
+      </div>
+    )}
+    <slot />
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    padding-block: clamp(4rem, 9vw, 8rem) clamp(3rem, 8vw, 7rem);
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .hero-inner {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1rem, 2vw, 1.75rem);
+  }
+  .hero.center .hero-inner { align-items: center; text-align: center; }
+  .title {
+    max-width: 20ch;
+    font-size: var(--step-6);
+    font-weight: 640;
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+  }
+  .hero.center .title { max-width: 26ch; }
+  .sub {
+    max-width: 56ch;
+    font-size: var(--step-1);
+    color: var(--text-2);
+    line-height: 1.45;
+    font-weight: 420;
+  }
+  .ctas {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+  }
+  /* Staggered reveal */
+  .hero .eyebrow { transition-delay: 0ms; }
+  .hero .title { transition-delay: 80ms; }
+  .hero .sub { transition-delay: 160ms; }
+  .hero .ctas { transition-delay: 240ms; }
+</style>

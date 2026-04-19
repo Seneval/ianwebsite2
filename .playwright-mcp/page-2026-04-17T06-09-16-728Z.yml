@@ -1,0 +1,215 @@
+- generic [active] [ref=e1]:
+  - link "Saltar al contenido" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "iAN — Inteligencia Artificial para Negocios" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e7]
+        - generic [ref=e10]:
+          - generic [ref=e11]: iAN
+          - generic [ref=e12]: Inteligencia Artificial para Negocios
+      - navigation "Principal" [ref=e13]:
+        - link "Servicios" [ref=e14] [cursor=pointer]:
+          - /url: /servicios/
+        - link "Proceso" [ref=e15] [cursor=pointer]:
+          - /url: /proceso/
+        - link "IA Offline" [ref=e16] [cursor=pointer]:
+          - /url: /ia-offline/
+        - link "Cursos" [ref=e17] [cursor=pointer]:
+          - /url: /cursos/
+        - link "Blog" [ref=e18] [cursor=pointer]:
+          - /url: /blog/
+        - link "Contacto" [ref=e19] [cursor=pointer]:
+          - /url: /contacto/
+      - link "Agenda una llamada →" [ref=e21] [cursor=pointer]:
+        - /url: /contacto/
+    - text: →
+  - main [ref=e22]:
+    - generic [ref=e24]:
+      - generic [ref=e25]: Proceso
+      - heading "Entendemos primero. Implementamos después." [level=1] [ref=e26]:
+        - text: Entendemos primero.
+        - emphasis [ref=e27]: Implementamos después
+        - text: .
+      - paragraph [ref=e28]: La mayoría de proyectos de IA fracasan porque alguien propuso una solución antes de entender el problema. Nosotros invertimos la secuencia — y así evitamos los falsos arranques que cuestan caro.
+      - link "Agenda la llamada 01 →" [ref=e30] [cursor=pointer]:
+        - /url: /contacto/
+    - list [ref=e33]:
+      - listitem [ref=e34]:
+        - generic [ref=e35]:
+          - generic [ref=e36]: "01"
+          - generic [ref=e37]: 30 minutos · sin costo
+        - generic [ref=e38]:
+          - heading "Llamada exploratoria" [level=2] [ref=e39]
+          - paragraph [ref=e40]: Nos cuentas dónde aprieta el zapato. Escuchamos más de lo que hablamos. Salimos con una lectura honesta de si tiene sentido que trabajemos juntos o no — y, si no, a quién más podrías acercarte.
+          - generic [ref=e41]:
+            - generic [ref=e42]: Entregable
+            - generic [ref=e43]: Diagnóstico verbal preliminar y recomendación de siguiente paso.
+      - listitem [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]: "02"
+          - generic [ref=e47]: 2-3 días hábiles
+        - generic [ref=e48]:
+          - heading "Propuesta de inmersión" [level=2] [ref=e49]
+          - paragraph [ref=e50]: "Si hay fit, te enviamos el alcance de la inmersión: qué áreas entrevistaremos, qué sistemas revisaremos, cuántos días estaremos dentro, qué entregaremos y cuánto cuesta. Sin letra chica."
+          - generic [ref=e51]:
+            - generic [ref=e52]: Entregable
+            - generic [ref=e53]: Propuesta ejecutiva firmable.
+      - listitem [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]: "03"
+          - generic [ref=e57]: 3-10 días hábiles
+        - generic [ref=e58]:
+          - heading "Inmersión operativa" [level=2] [ref=e59]
+          - paragraph [ref=e60]: Entramos hasta la cocina. Entrevistamos a dueños, directores y operativos. Sombreamos procesos reales (cómo se hace una factura, cómo se arma una propuesta, cómo entra un cliente). Revisamos sistemas, hojas de cálculo y herramientas que ya usan. No asumimos nada.
+          - generic [ref=e61]:
+            - generic [ref=e62]: Entregable
+            - generic [ref=e63]: Mapa de procesos + inventario de puntos de dolor priorizados.
+      - listitem [ref=e64]:
+        - generic [ref=e65]:
+          - generic [ref=e66]: "04"
+          - generic [ref=e67]: 5-7 días hábiles
+        - generic [ref=e68]:
+          - heading "Menú de recomendaciones" [level=2] [ref=e69]
+          - paragraph [ref=e70]: "Regresamos con un menú de oportunidades ordenadas por impacto, esfuerzo y riesgo. Cada oportunidad lleva: qué automatizar, con qué stack, cuánto tiempo toma, cuánto cuesta, qué retorno esperamos y qué puede salir mal. Tú decides qué va al cierre y qué no."
+          - generic [ref=e71]:
+            - generic [ref=e72]: Entregable
+            - generic [ref=e73]: Menú priorizado + taller ejecutivo de decisión.
+      - listitem [ref=e74]:
+        - generic [ref=e75]:
+          - generic [ref=e76]: "05"
+          - generic [ref=e77]: Sprints de 2-3 semanas
+        - generic [ref=e78]:
+          - heading "Implementación" [level=2] [ref=e79]
+          - paragraph [ref=e80]: Construimos en ciclos cortos con entregas visibles cada sprint. Preferimos lanzar algo pequeño y en producción, que algo enorme y teórico. Cada entrega se mide contra un KPI acordado al inicio.
+          - generic [ref=e81]:
+            - generic [ref=e82]: Entregable
+            - generic [ref=e83]: Agentes, integraciones o playbooks en producción.
+      - listitem [ref=e84]:
+        - generic [ref=e85]:
+          - generic [ref=e86]: "06"
+          - generic [ref=e87]: Continuo durante implementación
+        - generic [ref=e88]:
+          - heading "Capacitación y adopción" [level=2] [ref=e89]
+          - paragraph [ref=e90]: Capacitamos a los usuarios finales conforme cada pieza entra a producción. No al final. La IA que no se usa todos los días nunca se usó. Dejamos documentación interna escrita para tu organización.
+          - generic [ref=e91]:
+            - generic [ref=e92]: Entregable
+            - generic [ref=e93]: Equipo entrenado + documentación en tu intranet.
+      - listitem [ref=e94]:
+        - generic [ref=e95]:
+          - generic [ref=e96]: "07"
+          - generic [ref=e97]: 3-6 meses post-lanzamiento
+        - generic [ref=e98]:
+          - heading "Acompañamiento" [level=2] [ref=e99]
+          - paragraph [ref=e100]: Afinamos. Los modelos cambian, los procesos evolucionan, las necesidades aparecen. Nos quedamos contigo para mantener todo funcionando y detectar la siguiente oportunidad antes de que se vuelva urgente.
+          - generic [ref=e101]:
+            - generic [ref=e102]: Entregable
+            - generic [ref=e103]: Revisiones mensuales + roadmap continuo.
+    - generic [ref=e105]:
+      - generic [ref=e106]:
+        - generic [ref=e107]: Principios
+        - heading "Cinco cosas en las que no cedemos." [level=2] [ref=e108]
+      - generic [ref=e109]:
+        - generic [ref=e110]:
+          - heading "Empezar pequeño, medir real." [level=3] [ref=e111]
+          - paragraph [ref=e112]: Preferimos tener algo imperfecto corriendo en producción en 3 semanas que algo brillante en un PowerPoint a 6 meses.
+        - generic [ref=e113]:
+          - heading "Tu gente usa lo que hicimos." [level=3] [ref=e114]
+          - paragraph [ref=e115]: Adopción > tecnología. Una herramienta ignorada por el equipo es un costo, no un activo.
+        - generic [ref=e116]:
+          - heading "Honestidad sobre los límites." [level=3] [ref=e117]
+          - paragraph [ref=e118]: Si la IA no es la respuesta, te lo decimos. A veces la solución es un cambio de proceso, no un modelo.
+        - generic [ref=e119]:
+          - heading "Datos donde deben estar." [level=3] [ref=e120]
+          - paragraph [ref=e121]: "Cuando la información es sensible, no negociamos: se queda en tu infraestructura. Punto."
+        - generic [ref=e122]:
+          - heading "Documentado, reproducible, auditable." [level=3] [ref=e123]
+          - paragraph [ref=e124]: Nada de magia negra. Todo lo que hacemos queda escrito, versionado y explicable a tu equipo.
+    - generic [ref=e127]:
+      - generic [ref=e128]:
+        - heading "Agenda una llamada exploratoria" [level=2] [ref=e129]
+        - paragraph [ref=e130]: 30 minutos. Sin costo. Salimos con una lectura honesta de qué vale la pena automatizar en tu operación y qué no.
+      - generic [ref=e131]:
+        - link "Agenda una llamada →" [ref=e132] [cursor=pointer]:
+          - /url: /contacto/
+        - link "Ver el proceso" [ref=e133] [cursor=pointer]:
+          - /url: /proceso/
+  - contentinfo [ref=e134]:
+    - generic [ref=e135]:
+      - generic [ref=e136]:
+        - link "iAN — Inteligencia Artificial para Negocios" [ref=e137] [cursor=pointer]:
+          - /url: /
+          - img [ref=e139]
+          - generic [ref=e142]:
+            - generic [ref=e143]: iAN
+            - generic [ref=e144]: Inteligencia Artificial para Negocios
+        - paragraph [ref=e145]: Convertimos la IA en ventaja operativa. Consultoría, agentes e implementaciones a la medida para empresas en México y Latinoamérica.
+        - generic [ref=e146]: Agendas abiertas 2026
+      - generic [ref=e147]:
+        - heading "Servicios" [level=4] [ref=e148]
+        - list [ref=e149]:
+          - listitem [ref=e150]:
+            - link "Agentes de IA" [ref=e151] [cursor=pointer]:
+              - /url: /servicios/#agentes
+          - listitem [ref=e152]:
+            - link "Eficiencia con IA" [ref=e153] [cursor=pointer]:
+              - /url: /servicios/#eficiencia
+          - listitem [ref=e154]:
+            - link "Capacitación corporativa" [ref=e155] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e156]:
+            - link "IA Offline / On-Premise" [ref=e157] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e158]:
+            - link "Diagnóstico IA" [ref=e159] [cursor=pointer]:
+              - /url: /servicios/#auditoria
+      - generic [ref=e160]:
+        - heading "Empresa" [level=4] [ref=e161]
+        - list [ref=e162]:
+          - listitem [ref=e163]:
+            - link "Servicios" [ref=e164] [cursor=pointer]:
+              - /url: /servicios/
+          - listitem [ref=e165]:
+            - link "Proceso" [ref=e166] [cursor=pointer]:
+              - /url: /proceso/
+          - listitem [ref=e167]:
+            - link "IA Offline" [ref=e168] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e169]:
+            - link "Cursos" [ref=e170] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e171]:
+            - link "Blog" [ref=e172] [cursor=pointer]:
+              - /url: /blog/
+          - listitem [ref=e173]:
+            - link "Contacto" [ref=e174] [cursor=pointer]:
+              - /url: /contacto/
+      - generic [ref=e175]:
+        - heading "Contacto" [level=4] [ref=e176]
+        - list [ref=e177]:
+          - listitem [ref=e178]:
+            - link "hola@inteligenciaartificialparanegocios.com" [ref=e179] [cursor=pointer]:
+              - /url: mailto:hola@inteligenciaartificialparanegocios.com
+          - listitem [ref=e180]:
+            - link "Agenda una llamada" [ref=e181] [cursor=pointer]:
+              - /url: /contacto/
+          - listitem [ref=e182]:
+            - link "Datasilo →" [ref=e183] [cursor=pointer]:
+              - /url: https://datasilo.mx
+    - generic [ref=e184]:
+      - paragraph [ref=e185]: © 2026 Inteligencia Artificial para Negocios. Todos los derechos reservados.
+      - paragraph [ref=e186]: Ciudad de México · México
+  - generic [ref=e189]:
+    - button "Menu" [ref=e190]:
+      - img [ref=e192]
+      - generic: Menu
+    - button "Inspect" [ref=e196]:
+      - img [ref=e198]
+      - generic: Inspect
+    - button "Audit" [ref=e200]:
+      - img [ref=e202]
+      - generic: Audit
+    - button "Settings" [ref=e205]:
+      - img [ref=e207]
+      - generic: Settings

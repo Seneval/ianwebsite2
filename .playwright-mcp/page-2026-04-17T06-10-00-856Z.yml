@@ -1,0 +1,161 @@
+- generic [active] [ref=e1]:
+  - link "Saltar al contenido" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "iAN — Inteligencia Artificial para Negocios" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e7]
+        - generic [ref=e10]:
+          - generic [ref=e11]: iAN
+          - generic [ref=e12]: Inteligencia Artificial para Negocios
+      - navigation "Principal" [ref=e13]:
+        - link "Servicios" [ref=e14] [cursor=pointer]:
+          - /url: /servicios/
+        - link "Proceso" [ref=e15] [cursor=pointer]:
+          - /url: /proceso/
+        - link "IA Offline" [ref=e16] [cursor=pointer]:
+          - /url: /ia-offline/
+        - link "Cursos" [ref=e17] [cursor=pointer]:
+          - /url: /cursos/
+        - link "Blog" [ref=e18] [cursor=pointer]:
+          - /url: /blog/
+        - link "Contacto" [ref=e19] [cursor=pointer]:
+          - /url: /contacto/
+      - link "Agenda una llamada →" [ref=e21] [cursor=pointer]:
+        - /url: /contacto/
+    - text: →
+  - main [ref=e22]:
+    - generic [ref=e24]:
+      - generic [ref=e25]: Blog
+      - heading "IA aplicada a empresas, sin humo." [level=1] [ref=e26]:
+        - text: IA aplicada a empresas,
+        - emphasis [ref=e27]: sin humo
+        - text: .
+      - paragraph [ref=e28]: Artículos prácticos para directores, socios y líderes operativos que están evaluando o implementando IA en su organización. Escritos para decidir, no para impresionar.
+    - list [ref=e31]:
+      - listitem [ref=e32]:
+        - 'link "1 de abril de 2026 · agentes implementación Agentes de IA para empresas en México: qué son, qué no son y cuándo valen la pena Una guía práctica para entender qué es un agente de IA, en qué se diferencia de un chatbot, cuándo implementarlo y los errores más comunes en proyectos de agentes en empresas mexicanas. Leer artículo" [ref=e33] [cursor=pointer]':
+          - /url: /blog/agentes-ia-empresas-mexico/
+          - figure [ref=e34]:
+            - img "Equipo revisando implementación de agentes de IA en una oficina moderna" [ref=e35]
+          - generic [ref=e36]:
+            - time [ref=e37]: 1 de abril de 2026
+            - generic [ref=e38]: ·
+            - generic [ref=e39]: agentes
+            - generic [ref=e40]: implementación
+          - 'heading "Agentes de IA para empresas en México: qué son, qué no son y cuándo valen la pena" [level=2] [ref=e41]'
+          - paragraph [ref=e42]: Una guía práctica para entender qué es un agente de IA, en qué se diferencia de un chatbot, cuándo implementarlo y los errores más comunes en proyectos de agentes en empresas mexicanas.
+          - generic [ref=e43]:
+            - text: Leer artículo
+            - generic [ref=e44]: →
+      - listitem [ref=e45]:
+        - 'link "18 de marzo de 2026 · ia-offline legal IA offline para despachos legales: por qué tus expedientes no pueden vivir en la nube Guía para socios de despachos legales y directores jurídicos sobre cuándo implementar IA offline, qué riesgos elimina, qué casos de uso concretos aplica y cómo evaluar proveedores. Leer artículo" [ref=e46] [cursor=pointer]':
+          - /url: /blog/ia-offline-despachos-legales/
+          - figure [ref=e47]:
+            - img "Servidor on-premise ejecutando modelos de IA privados para un despacho legal" [ref=e48]
+          - generic [ref=e49]:
+            - time [ref=e50]: 18 de marzo de 2026
+            - generic [ref=e51]: ·
+            - generic [ref=e52]: ia-offline
+            - generic [ref=e53]: legal
+          - 'heading "IA offline para despachos legales: por qué tus expedientes no pueden vivir en la nube" [level=2] [ref=e54]'
+          - paragraph [ref=e55]: Guía para socios de despachos legales y directores jurídicos sobre cuándo implementar IA offline, qué riesgos elimina, qué casos de uso concretos aplica y cómo evaluar proveedores.
+          - generic [ref=e56]:
+            - text: Leer artículo
+            - generic [ref=e57]: →
+      - listitem [ref=e58]:
+        - link "24 de febrero de 2026 · capacitación cursos Siete errores al capacitar a tu equipo en IA (y cómo evitarlos) Guía para directores de RRHH, CEOs y líderes operativos que están planeando capacitar a su equipo en inteligencia artificial. Qué funciona, qué no, y qué deberías exigir de un proveedor. Leer artículo" [ref=e59] [cursor=pointer]:
+          - /url: /blog/errores-capacitacion-ia-empresas/
+          - figure [ref=e60]:
+            - img "Sala de capacitación corporativa con instructor frente a un grupo" [ref=e61]
+          - generic [ref=e62]:
+            - time [ref=e63]: 24 de febrero de 2026
+            - generic [ref=e64]: ·
+            - generic [ref=e65]: capacitación
+            - generic [ref=e66]: cursos
+          - heading "Siete errores al capacitar a tu equipo en IA (y cómo evitarlos)" [level=2] [ref=e67]
+          - paragraph [ref=e68]: Guía para directores de RRHH, CEOs y líderes operativos que están planeando capacitar a su equipo en inteligencia artificial. Qué funciona, qué no, y qué deberías exigir de un proveedor.
+          - generic [ref=e69]:
+            - text: Leer artículo
+            - generic [ref=e70]: →
+  - contentinfo [ref=e71]:
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - link "iAN — Inteligencia Artificial para Negocios" [ref=e74] [cursor=pointer]:
+          - /url: /
+          - img [ref=e76]
+          - generic [ref=e79]:
+            - generic [ref=e80]: iAN
+            - generic [ref=e81]: Inteligencia Artificial para Negocios
+        - paragraph [ref=e82]: Convertimos la IA en ventaja operativa. Consultoría, agentes e implementaciones a la medida para empresas en México y Latinoamérica.
+        - generic [ref=e83]: Agendas abiertas 2026
+      - generic [ref=e84]:
+        - heading "Servicios" [level=4] [ref=e85]
+        - list [ref=e86]:
+          - listitem [ref=e87]:
+            - link "Agentes de IA" [ref=e88] [cursor=pointer]:
+              - /url: /servicios/#agentes
+          - listitem [ref=e89]:
+            - link "Eficiencia con IA" [ref=e90] [cursor=pointer]:
+              - /url: /servicios/#eficiencia
+          - listitem [ref=e91]:
+            - link "Capacitación corporativa" [ref=e92] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e93]:
+            - link "IA Offline / On-Premise" [ref=e94] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e95]:
+            - link "Diagnóstico IA" [ref=e96] [cursor=pointer]:
+              - /url: /servicios/#auditoria
+      - generic [ref=e97]:
+        - heading "Empresa" [level=4] [ref=e98]
+        - list [ref=e99]:
+          - listitem [ref=e100]:
+            - link "Servicios" [ref=e101] [cursor=pointer]:
+              - /url: /servicios/
+          - listitem [ref=e102]:
+            - link "Proceso" [ref=e103] [cursor=pointer]:
+              - /url: /proceso/
+          - listitem [ref=e104]:
+            - link "IA Offline" [ref=e105] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e106]:
+            - link "Cursos" [ref=e107] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e108]:
+            - link "Blog" [ref=e109] [cursor=pointer]:
+              - /url: /blog/
+          - listitem [ref=e110]:
+            - link "Contacto" [ref=e111] [cursor=pointer]:
+              - /url: /contacto/
+      - generic [ref=e112]:
+        - heading "Contacto" [level=4] [ref=e113]
+        - list [ref=e114]:
+          - listitem [ref=e115]:
+            - link "hola@inteligenciaartificialparanegocios.com" [ref=e116] [cursor=pointer]:
+              - /url: mailto:hola@inteligenciaartificialparanegocios.com
+          - listitem [ref=e117]:
+            - link "Agenda una llamada" [ref=e118] [cursor=pointer]:
+              - /url: /contacto/
+          - listitem [ref=e119]:
+            - link "Datasilo →" [ref=e120] [cursor=pointer]:
+              - /url: https://datasilo.mx
+    - generic [ref=e121]:
+      - paragraph [ref=e122]: © 2026 Inteligencia Artificial para Negocios. Todos los derechos reservados.
+      - paragraph [ref=e123]: Ciudad de México · México
+  - generic [ref=e126]:
+    - button "Menu" [ref=e127]:
+      - img [ref=e129]
+      - generic: Menu
+    - button "Inspect" [ref=e133]:
+      - img [ref=e135]
+      - generic: Inspect
+    - button "Audit" [ref=e137]:
+      - generic [ref=e138]:
+        - img [ref=e139]
+        - img [ref=e142]
+      - generic: Audit
+    - button "Settings" [ref=e145]:
+      - img [ref=e147]
+      - generic: Settings

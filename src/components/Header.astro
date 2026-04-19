@@ -1,0 +1,151 @@
+---
+import Logo from './Logo.astro';
+import { NAV } from '../consts';
+const pathname = Astro.url.pathname;
+const isActive = (href: string) =>
+  href === '/' ? pathname === '/' : pathname.startsWith(href);
+---
+
+<header class="site-header" data-site-header>
+  <div class="container-x bar">
+    <Logo />
+    <nav class="nav" aria-label="Principal">
+      {NAV.map((item) => (
+        <a
+          href={item.href}
+          class:list={['nav-link', { active: isActive(item.href) }]}
+          aria-current={isActive(item.href) ? 'page' : undefined}
+        >
+          {item.label}
+        </a>
+      ))}
+    </nav>
+    <div class="cta">
+      <a href="/contacto/" class="btn btn-primary btn-arrow">Agenda una llamada</a>
+    </div>
+    <button class="menu-btn" data-menu-btn aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav class="mobile-nav" aria-label="Móvil">
+      {NAV.map((item) => (
+        <a href={item.href} class:list={['mobile-link', { active: isActive(item.href) }]}>
+          {item.label}
+        </a>
+      ))}
+      <a href="/contacto/" class="btn btn-primary btn-arrow mt">Agenda una llamada</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: color-mix(in oklch, var(--bg) 82%, transparent);
+    backdrop-filter: saturate(1.1) blur(14px);
+    -webkit-backdrop-filter: saturate(1.1) blur(14px);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s, background-color 0.3s;
+  }
+  .site-header[data-scrolled] {
+    border-bottom-color: var(--border);
+  }
+  .bar {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 2rem;
+    height: 72px;
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    justify-self: center;
+  }
+  .nav-link {
+    padding: 0.5rem 0.85rem;
+    font-size: 0.93rem;
+    font-weight: 460;
+    color: var(--text-2);
+    border-radius: 999px;
+    transition: color 0.2s, background 0.2s;
+  }
+  .nav-link:hover { color: var(--text-1); background: var(--bg-subtle); }
+  .nav-link.active { color: var(--text-1); background: var(--bg-subtle); }
+  .cta { justify-self: end; }
+  .menu-btn {
+    display: none;
+    width: 44px;
+    height: 44px;
+    background: transparent;
+    border: 1px solid var(--border-strong);
+    border-radius: 12px;
+    cursor: pointer;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 0;
+    justify-self: end;
+  }
+  .menu-btn span {
+    width: 18px; height: 1.5px;
+    background: var(--text-1);
+    border-radius: 2px;
+    transition: transform 0.3s var(--ease-out), opacity 0.2s;
+  }
+  .menu-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  .menu-btn[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .menu-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+  .mobile-menu {
+    display: none;
+    padding: 1rem clamp(1.25rem, 4vw, 2.5rem) 1.5rem;
+    border-top: 1px solid var(--border);
+    background: var(--bg-elevated);
+  }
+  .mobile-nav { display: flex; flex-direction: column; gap: 0.25rem; }
+  .mobile-link {
+    padding: 0.85rem 0.5rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-1);
+  }
+  .mobile-link.active { color: var(--accent-7); }
+  .mt { margin-top: 1rem; align-self: flex-start; }
+
+  @media (max-width: 960px) {
+    .nav, .cta { display: none; }
+    .menu-btn { display: inline-flex; }
+    .bar { grid-template-columns: auto 1fr auto; }
+    .mobile-menu:not([hidden]) { display: block; }
+  }
+</style>
+
+<script>
+  const header = document.querySelector('[data-site-header]') as HTMLElement | null;
+  const menuBtn = document.querySelector('[data-menu-btn]') as HTMLButtonElement | null;
+  const menu = document.querySelector('[data-mobile-menu]') as HTMLElement | null;
+
+  const onScroll = () => {
+    if (!header) return;
+    if (window.scrollY > 8) header.setAttribute('data-scrolled', '');
+    else header.removeAttribute('data-scrolled');
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  menuBtn?.addEventListener('click', () => {
+    const open = menuBtn.getAttribute('aria-expanded') === 'true';
+    menuBtn.setAttribute('aria-expanded', String(!open));
+    if (menu) {
+      if (open) menu.setAttribute('hidden', '');
+      else menu.removeAttribute('hidden');
+    }
+  });
+</script>

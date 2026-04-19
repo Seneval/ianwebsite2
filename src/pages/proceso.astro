@@ -1,0 +1,217 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import CTASection from '../components/CTASection.astro';
+
+const steps = [
+  {
+    code: '01',
+    title: 'Llamada exploratoria',
+    time: '30 minutos · sin costo',
+    body: 'Nos cuentas dónde aprieta el zapato. Escuchamos más de lo que hablamos. Salimos con una lectura honesta de si tiene sentido que trabajemos juntos o no — y, si no, a quién más podrías acercarte.',
+    deliverable: 'Diagnóstico verbal preliminar y recomendación de siguiente paso.',
+  },
+  {
+    code: '02',
+    title: 'Propuesta de inmersión',
+    time: '2-3 días hábiles',
+    body: 'Si hay fit, te enviamos el alcance de la inmersión: qué áreas entrevistaremos, qué sistemas revisaremos, cuántos días estaremos dentro, qué entregaremos y cuánto cuesta. Sin letra chica.',
+    deliverable: 'Propuesta ejecutiva firmable.',
+  },
+  {
+    code: '03',
+    title: 'Inmersión operativa',
+    time: '3-10 días hábiles',
+    body: 'Entramos hasta la cocina. Entrevistamos a dueños, directores y operativos. Sombreamos procesos reales (cómo se hace una factura, cómo se arma una propuesta, cómo entra un cliente). Revisamos sistemas, hojas de cálculo y herramientas que ya usan. No asumimos nada.',
+    deliverable: 'Mapa de procesos + inventario de puntos de dolor priorizados.',
+  },
+  {
+    code: '04',
+    title: 'Menú de recomendaciones',
+    time: '5-7 días hábiles',
+    body: 'Regresamos con un menú de oportunidades ordenadas por impacto, esfuerzo y riesgo. Cada oportunidad lleva: qué automatizar, con qué stack, cuánto tiempo toma, cuánto cuesta, qué retorno esperamos y qué puede salir mal. Tú decides qué va al cierre y qué no.',
+    deliverable: 'Menú priorizado + taller ejecutivo de decisión.',
+  },
+  {
+    code: '05',
+    title: 'Implementación',
+    time: 'Sprints de 2-3 semanas',
+    body: 'Construimos en ciclos cortos con entregas visibles cada sprint. Preferimos lanzar algo pequeño y en producción, que algo enorme y teórico. Cada entrega se mide contra un KPI acordado al inicio.',
+    deliverable: 'Agentes, integraciones o playbooks en producción.',
+  },
+  {
+    code: '06',
+    title: 'Capacitación y adopción',
+    time: 'Continuo durante implementación',
+    body: 'Capacitamos a los usuarios finales conforme cada pieza entra a producción. No al final. La IA que no se usa todos los días nunca se usó. Dejamos documentación interna escrita para tu organización.',
+    deliverable: 'Equipo entrenado + documentación en tu intranet.',
+  },
+  {
+    code: '07',
+    title: 'Acompañamiento',
+    time: '3-6 meses post-lanzamiento',
+    body: 'Afinamos. Los modelos cambian, los procesos evolucionan, las necesidades aparecen. Nos quedamos contigo para mantener todo funcionando y detectar la siguiente oportunidad antes de que se vuelva urgente.',
+    deliverable: 'Revisiones mensuales + roadmap continuo.',
+  },
+];
+---
+
+<BaseLayout
+  title="Cómo trabajamos"
+  description="Siete pasos: de la llamada exploratoria al acompañamiento post-lanzamiento. Cómo entendemos tu operación antes de implementar IA, por qué funciona así y qué entregamos en cada fase."
+>
+  <Hero
+    eyebrow="Proceso"
+    title="Entendemos primero. <em>Implementamos después</em>."
+    subtitle="La mayoría de proyectos de IA fracasan porque alguien propuso una solución antes de entender el problema. Nosotros invertimos la secuencia — y así evitamos los falsos arranques que cuestan caro."
+    primaryCta={{ label: 'Agenda la llamada 01', href: '/contacto/' }}
+  />
+
+  <section class="section">
+    <div class="container-x">
+      <ol class="timeline">
+        {steps.map((s) => (
+          <li class="step reveal" id={`paso-${s.code}`}>
+            <div class="code-col">
+              <span class="code">{s.code}</span>
+              <span class="time">{s.time}</span>
+            </div>
+            <div class="content-col">
+              <h2 class="step-title">{s.title}</h2>
+              <p class="step-body">{s.body}</p>
+              <div class="deliverable">
+                <span class="dl-label">Entregable</span>
+                <span class="dl-value">{s.deliverable}</span>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section principles">
+    <div class="container-x">
+      <SectionHeader
+        eyebrow="Principios"
+        title="Cinco cosas en las que no cedemos."
+      />
+      <div class="pr-grid">
+        <div class="pr-item reveal">
+          <h3>Empezar pequeño, medir real.</h3>
+          <p>Preferimos tener algo imperfecto corriendo en producción en 3 semanas que algo brillante en un PowerPoint a 6 meses.</p>
+        </div>
+        <div class="pr-item reveal">
+          <h3>Tu gente usa lo que hicimos.</h3>
+          <p>Adopción > tecnología. Una herramienta ignorada por el equipo es un costo, no un activo.</p>
+        </div>
+        <div class="pr-item reveal">
+          <h3>Honestidad sobre los límites.</h3>
+          <p>Si la IA no es la respuesta, te lo decimos. A veces la solución es un cambio de proceso, no un modelo.</p>
+        </div>
+        <div class="pr-item reveal">
+          <h3>Datos donde deben estar.</h3>
+          <p>Cuando la información es sensible, no negociamos: se queda en tu infraestructura. Punto.</p>
+        </div>
+        <div class="pr-item reveal">
+          <h3>Documentado, reproducible, auditable.</h3>
+          <p>Nada de magia negra. Todo lo que hacemos queda escrito, versionado y explicable a tu equipo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CTASection />
+</BaseLayout>
+
+<style>
+  .timeline { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0; }
+  .step {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: var(--space-xl);
+    padding-block: var(--space-xl);
+    border-top: 1px solid var(--border);
+  }
+  .step:first-child { border-top: none; padding-top: 0; }
+  .code-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    position: sticky;
+    top: 100px;
+    align-self: start;
+  }
+  .code {
+    font-family: var(--font-mono);
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: var(--accent-7);
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .time {
+    font-size: 0.78rem;
+    color: var(--text-3);
+    letter-spacing: 0.02em;
+  }
+  .step-title {
+    font-size: var(--step-3);
+    font-weight: 640;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    max-width: 20ch;
+  }
+  .step-body {
+    color: var(--text-2);
+    line-height: 1.6;
+    margin-top: 0.85rem;
+    max-width: 60ch;
+  }
+  .deliverable {
+    margin-top: 1.5rem;
+    padding: 0.85rem 1rem;
+    background: var(--bg-subtle);
+    border-left: 2px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    max-width: 60ch;
+  }
+  .dl-label {
+    font-size: 0.7rem;
+    color: var(--text-3);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+  }
+  .dl-value {
+    font-size: 0.94rem;
+    color: var(--text-1);
+    font-weight: 440;
+  }
+  @media (max-width: 720px) {
+    .step { grid-template-columns: 1fr; gap: 0.75rem; }
+    .code-col { position: static; flex-direction: row; align-items: baseline; gap: 0.9rem; }
+    .code { font-size: 1.6rem; }
+  }
+
+  .principles { background: var(--bg-subtle); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .pr-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+  .pr-item {
+    padding: 1.5rem;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+  }
+  .pr-item h3 { font-size: 1.05rem; font-weight: 620; letter-spacing: -0.015em; margin-bottom: 0.6rem; }
+  .pr-item p { color: var(--text-2); font-size: 0.93rem; line-height: 1.55; }
+  @media (max-width: 900px) { .pr-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 580px) { .pr-grid { grid-template-columns: 1fr; } }
+</style>

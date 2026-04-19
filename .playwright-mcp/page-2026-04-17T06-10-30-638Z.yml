@@ -1,0 +1,163 @@
+- generic [active] [ref=e1]:
+  - link "Saltar al contenido" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "iAN — Inteligencia Artificial para Negocios" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e7]
+        - generic [ref=e10]:
+          - generic [ref=e11]: iAN
+          - generic [ref=e12]: Inteligencia Artificial para Negocios
+      - navigation "Principal" [ref=e13]:
+        - link "Servicios" [ref=e14] [cursor=pointer]:
+          - /url: /servicios/
+        - link "Proceso" [ref=e15] [cursor=pointer]:
+          - /url: /proceso/
+        - link "IA Offline" [ref=e16] [cursor=pointer]:
+          - /url: /ia-offline/
+        - link "Cursos" [ref=e17] [cursor=pointer]:
+          - /url: /cursos/
+        - link "Blog" [ref=e18] [cursor=pointer]:
+          - /url: /blog/
+        - link "Contacto" [ref=e19] [cursor=pointer]:
+          - /url: /contacto/
+      - link "Agenda una llamada →" [ref=e21] [cursor=pointer]:
+        - /url: /contacto/
+    - text: →
+  - main [ref=e22]:
+    - generic [ref=e24]:
+      - generic [ref=e25]:
+        - generic [ref=e26]: Contacto
+        - heading "Empecemos por una conversación." [level=1] [ref=e27]
+        - paragraph [ref=e28]: 30 minutos por videollamada. Sin costo. Nos cuentas dónde aprieta el zapato y salimos ambos con una lectura honesta de si tiene sentido trabajar juntos.
+        - list [ref=e29]:
+          - listitem [ref=e30]: Diagnóstico verbal inmediato al final de la llamada.
+          - listitem [ref=e31]: Si no somos los indicados, te decimos quién sí puede serlo.
+          - listitem [ref=e32]: Cero presión comercial. Si hay fit, lo hay; si no, lo hay otro día.
+      - generic [ref=e33]:
+        - paragraph [ref=e34]:
+          - generic [ref=e35]:
+            - text: "No llenar:"
+            - textbox "No llenar:" [ref=e36]
+        - generic [ref=e37]:
+          - generic [ref=e38]:
+            - generic [ref=e39]:
+              - text: Nombre
+              - emphasis [ref=e40]: "*"
+            - textbox "Nombre *" [ref=e41]
+          - generic [ref=e42]:
+            - generic [ref=e43]: Empresa
+            - textbox "Empresa" [ref=e44]
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - text: Email
+              - emphasis [ref=e48]: "*"
+            - textbox "Email *" [ref=e49]
+          - generic [ref=e50]:
+            - generic [ref=e51]: Teléfono / WhatsApp
+            - textbox "Teléfono / WhatsApp" [ref=e52]
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - text: ¿Qué te interesa?
+            - emphasis [ref=e55]: "*"
+          - combobox "¿Qué te interesa? *" [ref=e56]:
+            - option "Selecciona una opción" [selected]
+            - option "Diagnóstico operativo"
+            - option "Agentes de IA a la medida"
+            - option "Eficiencia con IA (Claude / GPT / Gemini)"
+            - option "Capacitación corporativa"
+            - option "IA offline / on-premise"
+            - option "Optimizar una implementación existente"
+            - option "Otro / no estoy seguro"
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - text: Cuéntanos brevemente
+            - emphasis [ref=e59]: "*"
+          - textbox "Cuéntanos brevemente *" [ref=e60]:
+            - /placeholder: Tamaño de empresa, industria, qué proceso duele más, qué has intentado antes...
+        - button "Enviar mensaje →" [ref=e61] [cursor=pointer]
+        - paragraph [ref=e62]:
+          - text: Te respondemos en menos de 1 día hábil. También puedes escribirnos directamente a
+          - link "hola@inteligenciaartificialparanegocios.com" [ref=e63] [cursor=pointer]:
+            - /url: mailto:hola@inteligenciaartificialparanegocios.com
+          - text: .
+  - contentinfo [ref=e64]:
+    - generic [ref=e65]:
+      - generic [ref=e66]:
+        - link "iAN — Inteligencia Artificial para Negocios" [ref=e67] [cursor=pointer]:
+          - /url: /
+          - img [ref=e69]
+          - generic [ref=e72]:
+            - generic [ref=e73]: iAN
+            - generic [ref=e74]: Inteligencia Artificial para Negocios
+        - paragraph [ref=e75]: Convertimos la IA en ventaja operativa. Consultoría, agentes e implementaciones a la medida para empresas en México y Latinoamérica.
+        - generic [ref=e76]: Agendas abiertas 2026
+      - generic [ref=e77]:
+        - heading "Servicios" [level=4] [ref=e78]
+        - list [ref=e79]:
+          - listitem [ref=e80]:
+            - link "Agentes de IA" [ref=e81] [cursor=pointer]:
+              - /url: /servicios/#agentes
+          - listitem [ref=e82]:
+            - link "Eficiencia con IA" [ref=e83] [cursor=pointer]:
+              - /url: /servicios/#eficiencia
+          - listitem [ref=e84]:
+            - link "Capacitación corporativa" [ref=e85] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e86]:
+            - link "IA Offline / On-Premise" [ref=e87] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e88]:
+            - link "Diagnóstico IA" [ref=e89] [cursor=pointer]:
+              - /url: /servicios/#auditoria
+      - generic [ref=e90]:
+        - heading "Empresa" [level=4] [ref=e91]
+        - list [ref=e92]:
+          - listitem [ref=e93]:
+            - link "Servicios" [ref=e94] [cursor=pointer]:
+              - /url: /servicios/
+          - listitem [ref=e95]:
+            - link "Proceso" [ref=e96] [cursor=pointer]:
+              - /url: /proceso/
+          - listitem [ref=e97]:
+            - link "IA Offline" [ref=e98] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e99]:
+            - link "Cursos" [ref=e100] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e101]:
+            - link "Blog" [ref=e102] [cursor=pointer]:
+              - /url: /blog/
+          - listitem [ref=e103]:
+            - link "Contacto" [ref=e104] [cursor=pointer]:
+              - /url: /contacto/
+      - generic [ref=e105]:
+        - heading "Contacto" [level=4] [ref=e106]
+        - list [ref=e107]:
+          - listitem [ref=e108]:
+            - link "hola@inteligenciaartificialparanegocios.com" [ref=e109] [cursor=pointer]:
+              - /url: mailto:hola@inteligenciaartificialparanegocios.com
+          - listitem [ref=e110]:
+            - link "Agenda una llamada" [ref=e111] [cursor=pointer]:
+              - /url: /contacto/
+          - listitem [ref=e112]:
+            - link "Datasilo →" [ref=e113] [cursor=pointer]:
+              - /url: https://datasilo.mx
+    - generic [ref=e114]:
+      - paragraph [ref=e115]: © 2026 Inteligencia Artificial para Negocios. Todos los derechos reservados.
+      - paragraph [ref=e116]: Ciudad de México · México
+  - generic [ref=e119]:
+    - button "Menu" [ref=e120]:
+      - img [ref=e122]
+      - generic: Menu
+    - button "Inspect" [ref=e126]:
+      - img [ref=e128]
+      - generic: Inspect
+    - button "Audit" [ref=e130]:
+      - img [ref=e132]
+      - generic: Audit
+    - button "Settings" [ref=e135]:
+      - img [ref=e137]
+      - generic: Settings

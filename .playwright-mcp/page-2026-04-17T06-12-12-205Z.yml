@@ -1,0 +1,146 @@
+- generic [active] [ref=e1]:
+  - link "Saltar al contenido" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "iAN — Inteligencia Artificial para Negocios" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e7]
+        - generic [ref=e11]: iAN
+      - text: →
+      - button "Abrir menú" [ref=e12] [cursor=pointer]
+    - text: →
+  - main [ref=e16]:
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - generic [ref=e20]: Contacto
+        - heading "Empecemos por una conversación." [level=1] [ref=e21]
+        - paragraph [ref=e22]: 30 minutos por videollamada. Sin costo. Nos cuentas dónde aprieta el zapato y salimos ambos con una lectura honesta de si tiene sentido trabajar juntos.
+        - list [ref=e23]:
+          - listitem [ref=e24]: Diagnóstico verbal inmediato al final de la llamada.
+          - listitem [ref=e25]: Si no somos los indicados, te decimos quién sí puede serlo.
+          - listitem [ref=e26]: Cero presión comercial. Si hay fit, lo hay; si no, lo hay otro día.
+      - generic [ref=e27]:
+        - paragraph [ref=e28]:
+          - generic [ref=e29]:
+            - text: "No llenar:"
+            - textbox "No llenar:" [ref=e30]
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - text: Nombre
+              - emphasis [ref=e34]: "*"
+            - textbox "Nombre *" [ref=e35]
+          - generic [ref=e36]:
+            - generic [ref=e37]: Empresa
+            - textbox "Empresa" [ref=e38]
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - text: Email
+              - emphasis [ref=e42]: "*"
+            - textbox "Email *" [ref=e43]
+          - generic [ref=e44]:
+            - generic [ref=e45]: Teléfono / WhatsApp
+            - textbox "Teléfono / WhatsApp" [ref=e46]
+        - generic [ref=e47]:
+          - generic [ref=e48]:
+            - text: ¿Qué te interesa?
+            - emphasis [ref=e49]: "*"
+          - combobox "¿Qué te interesa? *" [ref=e50]:
+            - option "Selecciona una opción" [selected]
+            - option "Diagnóstico operativo"
+            - option "Agentes de IA a la medida"
+            - option "Eficiencia con IA (Claude / GPT / Gemini)"
+            - option "Capacitación corporativa"
+            - option "IA offline / on-premise"
+            - option "Optimizar una implementación existente"
+            - option "Otro / no estoy seguro"
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - text: Cuéntanos brevemente
+            - emphasis [ref=e53]: "*"
+          - textbox "Cuéntanos brevemente *" [ref=e54]:
+            - /placeholder: Tamaño de empresa, industria, qué proceso duele más, qué has intentado antes...
+        - button "Enviar mensaje →" [ref=e55] [cursor=pointer]
+        - paragraph [ref=e56]:
+          - text: Te respondemos en menos de 1 día hábil. También puedes escribirnos directamente a
+          - link "hola@inteligenciaartificialparanegocios.com" [ref=e57] [cursor=pointer]:
+            - /url: mailto:hola@inteligenciaartificialparanegocios.com
+          - text: .
+  - contentinfo [ref=e58]:
+    - generic [ref=e59]:
+      - generic [ref=e60]:
+        - link "iAN — Inteligencia Artificial para Negocios" [ref=e61] [cursor=pointer]:
+          - /url: /
+          - img [ref=e63]
+          - generic [ref=e67]: iAN
+        - paragraph [ref=e68]: Convertimos la IA en ventaja operativa. Consultoría, agentes e implementaciones a la medida para empresas en México y Latinoamérica.
+        - generic [ref=e69]: Agendas abiertas 2026
+      - generic [ref=e70]:
+        - heading "Servicios" [level=4] [ref=e71]
+        - list [ref=e72]:
+          - listitem [ref=e73]:
+            - link "Agentes de IA" [ref=e74] [cursor=pointer]:
+              - /url: /servicios/#agentes
+          - listitem [ref=e75]:
+            - link "Eficiencia con IA" [ref=e76] [cursor=pointer]:
+              - /url: /servicios/#eficiencia
+          - listitem [ref=e77]:
+            - link "Capacitación corporativa" [ref=e78] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e79]:
+            - link "IA Offline / On-Premise" [ref=e80] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e81]:
+            - link "Diagnóstico IA" [ref=e82] [cursor=pointer]:
+              - /url: /servicios/#auditoria
+      - generic [ref=e83]:
+        - heading "Empresa" [level=4] [ref=e84]
+        - list [ref=e85]:
+          - listitem [ref=e86]:
+            - link "Servicios" [ref=e87] [cursor=pointer]:
+              - /url: /servicios/
+          - listitem [ref=e88]:
+            - link "Proceso" [ref=e89] [cursor=pointer]:
+              - /url: /proceso/
+          - listitem [ref=e90]:
+            - link "IA Offline" [ref=e91] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e92]:
+            - link "Cursos" [ref=e93] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e94]:
+            - link "Blog" [ref=e95] [cursor=pointer]:
+              - /url: /blog/
+          - listitem [ref=e96]:
+            - link "Contacto" [ref=e97] [cursor=pointer]:
+              - /url: /contacto/
+      - generic [ref=e98]:
+        - heading "Contacto" [level=4] [ref=e99]
+        - list [ref=e100]:
+          - listitem [ref=e101]:
+            - link "hola@inteligenciaartificialparanegocios.com" [ref=e102] [cursor=pointer]:
+              - /url: mailto:hola@inteligenciaartificialparanegocios.com
+          - listitem [ref=e103]:
+            - link "Agenda una llamada" [ref=e104] [cursor=pointer]:
+              - /url: /contacto/
+          - listitem [ref=e105]:
+            - link "Datasilo →" [ref=e106] [cursor=pointer]:
+              - /url: https://datasilo.mx
+    - generic [ref=e107]:
+      - paragraph [ref=e108]: © 2026 Inteligencia Artificial para Negocios. Todos los derechos reservados.
+      - paragraph [ref=e109]: Ciudad de México · México
+  - generic [ref=e112]:
+    - button "Menu" [ref=e113]:
+      - img [ref=e115]
+      - generic: Menu
+    - button "Inspect" [ref=e119]:
+      - img [ref=e121]
+      - generic: Inspect
+    - button "Audit" [ref=e123]:
+      - img [ref=e125]
+      - generic: Audit
+    - button "Settings" [ref=e128]:
+      - img [ref=e130]
+      - generic: Settings

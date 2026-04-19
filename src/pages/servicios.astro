@@ -1,0 +1,238 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import CTASection from '../components/CTASection.astro';
+
+const serviceLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  serviceType: 'Consultoría e implementación de Inteligencia Artificial para empresas',
+  provider: {
+    '@type': 'Organization',
+    name: 'iAN — Inteligencia Artificial para Negocios',
+    url: 'https://inteligenciaartificialparanegocios.com',
+  },
+  areaServed: { '@type': 'Country', name: 'México' },
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Servicios iAN',
+    itemListElement: [
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Agentes de IA a la medida' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Eficiencia con IA' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Capacitación corporativa en IA' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'IA Offline / On-Premise' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Diagnóstico IA' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Optimización de implementaciones' } },
+    ],
+  },
+};
+
+const services = [
+  {
+    id: 'agentes',
+    tag: 'Implementación · 4-10 semanas',
+    title: 'Agentes de IA a la medida',
+    lede: 'No chatbots que responden preguntas — trabajadores digitales que completan tareas fin-a-fin dentro de tus sistemas.',
+    body: 'Diseñamos y desplegamos agentes que leen correos, consultan tu CRM, completan trámites, generan reportes, dan seguimiento a leads o procesan facturas. Se integran con las herramientas que ya usas (Google Workspace, Microsoft 365, HubSpot, Salesforce, SAP, SAT, ERPs propios) y se miden por tareas completadas, no por interacciones.',
+    bullets: [
+      'Arquitectura multi-agente con orquestación, memoria y herramientas.',
+      'Integración con APIs y sistemas internos (OAuth, webhooks, RPA cuando aplica).',
+      'Observabilidad: cada ejecución queda trazada para auditoría y mejora.',
+      'Criterios de handoff a humano cuando el agente no tiene confianza suficiente.',
+    ],
+  },
+  {
+    id: 'eficiencia',
+    tag: 'Workflow · 2-4 semanas',
+    title: 'Eficiencia con IA en el día a día',
+    lede: 'Sacar partido real a Claude, Gemini, GPT y Copilot dentro de tu operación sin volverlo una distracción.',
+    body: 'No basta con "darles acceso". Construimos playbooks y prompts por rol (ventas, legal, marketing, RRHH, atención a clientes, finanzas), plantillas que viven dentro de sus herramientas y una capa de gobierno: quién puede hacer qué, con qué modelos y qué información.',
+    bullets: [
+      'Playbooks por área con prompts, flujos y controles de calidad.',
+      'Selección y gobierno de modelos (Claude, Gemini, GPT o mezcla).',
+      'Plantillas de prompts versionadas y desplegadas a tu equipo.',
+      'KPIs de adopción reales: medimos uso, no descargas.',
+    ],
+  },
+  {
+    id: 'cursos',
+    tag: 'Capacitación · 1 día a 6 semanas',
+    title: 'Capacitación corporativa en IA',
+    lede: 'Programas presenciales y remotos para que tu equipo use IA todos los días, no solo cuando se acuerda.',
+    body: 'Diseñamos tres niveles: básico para colaboradores operativos, avanzado para power-users y ejecutivo para dueños y C-level. Cada programa se construye sobre tus procesos reales: los ejercicios son cosas que tu equipo hace de verdad en el trabajo.',
+    bullets: [
+      'Nivel básico: alfabetización aplicada al puesto de cada persona.',
+      'Nivel avanzado: automatizaciones, agentes ligeros, integración con herramientas.',
+      'Nivel ejecutivo: decisiones de adopción, riesgo, proveedores y gobernanza.',
+      'Sesiones en español y en inglés. Online o presencial en CDMX y MTY.',
+    ],
+  },
+  {
+    id: 'offline',
+    tag: 'On-Premise · 6-14 semanas',
+    title: 'IA Offline para datos sensibles',
+    lede: 'Cuando tu información no puede salir de tu infraestructura: modelos abiertos corriendo dentro de tu perímetro.',
+    body: 'Despachos legales, consultorios, contables, auditores, gobierno y cualquier empresa regulada. Desplegamos modelos open-source (Llama, Qwen, Mistral) dentro de tus servidores o en colocación en México. Con RAG privado sobre tus documentos y cero envío a la nube pública.',
+    bullets: [
+      'Selección de modelo por caso de uso y hardware disponible.',
+      'RAG privado sobre archivos, SharePoint, Drive, base de datos interna.',
+      'Interfaces tipo chat para tu equipo, API para tus sistemas.',
+      'Línea hermana: <a href="https://datasilo.mx" target="_blank" rel="noopener" class="link">Datasilo</a> — hardware y software especializado.',
+    ],
+  },
+  {
+    id: 'auditoria',
+    tag: 'Diagnóstico · 1-3 semanas',
+    title: 'Diagnóstico e inmersión operativa',
+    lede: 'Antes de implementar nada: entramos a tu operación a entender qué vale la pena automatizar — y qué no.',
+    body: 'Es la puerta de entrada más común: una inmersión corta donde mapeamos procesos, entrevistamos áreas clave, revisamos sistemas y salimos con un menú priorizado de oportunidades. Cada recomendación lleva estimación de impacto, esfuerzo y riesgo.',
+    bullets: [
+      'Entrevistas con 5 a 15 personas clave de tu organización.',
+      'Mapeo de procesos y detección de cuellos de botella.',
+      'Menú priorizado por ROI, esfuerzo y sensibilidad de datos.',
+      'Entregable ejecutivo + taller de decisión con el liderazgo.',
+    ],
+  },
+  {
+    id: 'optimizacion',
+    tag: 'Continuidad · 2-6 semanas',
+    title: 'Optimización de implementaciones existentes',
+    lede: '¿Ya invertiste en IA y no rinde? Auditamos y afinamos sin tirar lo que ya hiciste.',
+    body: 'Revisamos prompts, cadenas de agentes, arquitectura RAG, integraciones, gobernanza y adopción. Identificamos qué está matando la calidad o la eficiencia y lo corregimos. En varios proyectos hemos recuperado implementaciones que se consideraban fallidas.',
+    bullets: [
+      'Auditoría técnica: prompts, flows, modelos, pipelines de RAG.',
+      'Auditoría de adopción: por qué el equipo no lo usa — la respuesta suele ser UX, no IA.',
+      'Plan de fixes priorizado con costo-beneficio.',
+      'Acompañamiento hasta que los KPIs se recuperan.',
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Servicios de IA para empresas"
+  description="Seis servicios concretos: agentes de IA, eficiencia operativa, capacitación corporativa, IA offline, diagnóstico e integración. Implementación medible en semanas, no trimestres."
+  structuredData={serviceLd}
+>
+  <Hero
+    eyebrow="Servicios"
+    title="Seis formas concretas de convertir IA en ventaja operativa."
+    subtitle="Cada servicio se puede contratar por separado o como parte de un plan de adopción. Todos comienzan con un diagnóstico operativo — implementamos donde realmente mueve la aguja."
+    primaryCta={{ label: 'Agendar diagnóstico', href: '/contacto/' }}
+    secondaryCta={{ label: 'Ver el proceso', href: '/proceso/' }}
+  />
+
+  <section class="section services-full">
+    <div class="container-x">
+      {services.map((s, i) => (
+        <article class="svc-row reveal" id={s.id}>
+          <div class="svc-meta">
+            <span class="num">0{i + 1}</span>
+            <span class="tag">{s.tag}</span>
+          </div>
+          <div class="svc-content">
+            <h2 class="svc-title">{s.title}</h2>
+            <p class="svc-lede">{s.lede}</p>
+            <p class="svc-body">{s.body}</p>
+            <ul class="svc-bullets">
+              {s.bullets.map((b) => <li set:html={b} />)}
+            </ul>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <CTASection
+    title="¿Cuál de estos te aplica hoy?"
+    body="Si no estás seguro, la llamada exploratoria es gratuita. 30 minutos y salimos ambos con claridad — implementemos contigo o no."
+  />
+</BaseLayout>
+
+<style>
+  .services-full { padding-top: 0; }
+  .svc-row {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: var(--space-xl);
+    padding-block: var(--space-xl);
+    border-top: 1px solid var(--border);
+  }
+  .svc-row:first-child { border-top: none; padding-top: 0; }
+  .svc-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    position: sticky;
+    top: 100px;
+    align-self: start;
+  }
+  .num {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text-3);
+    letter-spacing: 0.05em;
+  }
+  .svc-meta .tag { align-self: flex-start; }
+  .svc-content { max-width: 52rem; }
+  .svc-title {
+    font-size: var(--step-3);
+    font-weight: 640;
+    letter-spacing: -0.03em;
+    line-height: 1.08;
+    max-width: 22ch;
+  }
+  .svc-lede {
+    font-size: var(--step-1);
+    color: var(--text-1);
+    line-height: 1.4;
+    margin-top: 0.75rem;
+    max-width: 46ch;
+    font-weight: 440;
+  }
+  .svc-body {
+    color: var(--text-2);
+    line-height: 1.65;
+    margin-top: 1rem;
+    max-width: 58ch;
+  }
+  .svc-bullets {
+    list-style: none;
+    padding: 0;
+    margin: 1.25rem 0 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.7rem 1.5rem;
+  }
+  .svc-bullets li {
+    position: relative;
+    padding-left: 1.5rem;
+    color: var(--text-1);
+    font-size: 0.94rem;
+    line-height: 1.5;
+  }
+  .svc-bullets li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 8px;
+    height: 1px;
+    background: var(--accent-7);
+  }
+  .svc-bullets li :global(a) {
+    color: var(--text-1);
+    background-image: linear-gradient(var(--accent), var(--accent));
+    background-repeat: no-repeat;
+    background-size: 100% 1px;
+    background-position: 0 100%;
+    padding-bottom: 1px;
+  }
+
+  @media (max-width: 860px) {
+    .svc-row { grid-template-columns: 1fr; gap: 1rem; }
+    .svc-meta { position: static; flex-direction: row; align-items: center; }
+    .svc-bullets { grid-template-columns: 1fr; }
+  }
+</style>

@@ -1,0 +1,232 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import CTASection from '../components/CTASection.astro';
+
+const programs = [
+  {
+    code: 'BÁSICO',
+    duration: '1 día o 3 sesiones',
+    audience: 'Colaboradores operativos',
+    title: 'IA aplicada al puesto',
+    lede: 'Alfabetización real — no "qué es GPT", sino "cómo esto hace tu trabajo 40% más rápido".',
+    topics: [
+      'Qué es y qué no es la IA generativa en términos prácticos.',
+      'Ejercicios con Claude, Gemini y GPT con casos reales del puesto.',
+      'Redacción, resúmenes, correos, investigación, formatos y plantillas.',
+      'Límites, errores típicos y cuándo desconfiar de la respuesta.',
+      'Seguridad de información, políticas internas y buenas prácticas.',
+    ],
+  },
+  {
+    code: 'AVANZADO',
+    duration: '4-6 semanas',
+    audience: 'Power-users y líderes operativos',
+    title: 'Automatización e integración con IA',
+    lede: 'Para quienes quieren construir — no solo usar. Del prompting experto a agentes ligeros.',
+    topics: [
+      'Prompting avanzado: estructura, contexto, técnicas de razonamiento.',
+      'Agentes ligeros con Custom GPTs, Gems, Projects y automatizaciones no-code.',
+      'Integración con Google Workspace, Microsoft 365, Notion y Slack.',
+      'Construcción de flows con Make, n8n y Zapier conectados a LLMs.',
+      'Principios de RAG: cómo hacer que la IA use tu información interna.',
+      'Medición: cómo saber si una automatización realmente ayuda.',
+    ],
+  },
+  {
+    code: 'EJECUTIVO',
+    duration: '1-2 días ejecutivos',
+    audience: 'Dueños, CEO, C-level y directivos',
+    title: 'IA como decisión estratégica',
+    lede: 'Sesiones diseñadas para quienes toman decisiones de adopción, presupuesto, riesgo y proveedores.',
+    topics: [
+      'Panorama honesto de la IA hoy — qué funciona, qué no, qué es ruido.',
+      'Cómo evaluar proveedores, modelos, SaaS y consultores (el chamuyómetro).',
+      'Gobernanza, riesgo regulatorio y compliance (NOM, LGPDPPSO, sectorial).',
+      'Cuándo IA offline, cuándo nube, cuándo híbrido.',
+      'Casos reales de implementaciones exitosas y fracasos documentados.',
+      'Framework de priorización: qué automatizar primero y por qué.',
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Cursos de IA para empresas"
+  description="Programas de capacitación en IA: nivel básico para equipos operativos, avanzado para power-users y ejecutivo para dueños y C-level. Diseñados a tu industria, con ejercicios sobre tus procesos reales."
+>
+  <Hero
+    eyebrow="Capacitación corporativa"
+    title="Programas de IA <em>hechos a tu industria</em>, no genéricos."
+    subtitle="Diseñamos tres niveles — básico, avanzado y ejecutivo — y los adaptamos al lenguaje, procesos y herramientas específicas de tu empresa. Los ejercicios son cosas que tu equipo hace de verdad en el trabajo."
+    primaryCta={{ label: 'Solicitar propuesta', href: '/contacto/' }}
+  />
+
+  <section class="section">
+    <div class="container-x">
+      {programs.map((p) => (
+        <article class="program reveal">
+          <header class="pr-head">
+            <span class="pr-code">{p.code}</span>
+            <span class="pr-meta">{p.duration} · {p.audience}</span>
+          </header>
+          <div class="pr-body">
+            <h2 class="pr-title">{p.title}</h2>
+            <p class="pr-lede">{p.lede}</p>
+            <h3 class="pr-tlabel">Contenido</h3>
+            <ul class="pr-topics">
+              {p.topics.map((t) => <li>{t}</li>)}
+            </ul>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section modality">
+    <div class="container-x grid">
+      <figure class="mod-media reveal">
+        <img
+          src="/images/training.jpg"
+          alt="Instructor frente a un grupo en una sala iluminada con pizarra"
+          loading="lazy"
+          decoding="async"
+          width="1080"
+          height="720"
+        />
+      </figure>
+      <div class="mod-copy">
+        <SectionHeader
+          eyebrow="Modalidad"
+          title="Presencial, remoto o híbrido."
+        />
+        <ul class="mod-list">
+          <li><strong>Presencial</strong> en CDMX, Monterrey, Guadalajara y cualquier ciudad con vuelo directo. También en tus oficinas.</li>
+          <li><strong>Remoto</strong> en vivo por Google Meet / Zoom / Teams, con ejercicios síncronos en salas virtuales.</li>
+          <li><strong>Híbrido</strong>: sesiones presenciales clave + remoto para alcance nacional.</li>
+          <li><strong>Idiomas:</strong> español y inglés.</li>
+          <li><strong>Material:</strong> playbooks, prompts y recursos quedan en tu Drive / SharePoint.</li>
+          <li><strong>Certificado</strong> nominal de participación para cada asistente.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <CTASection
+    title="Dinos qué equipo quieres capacitar."
+    body="En 48 horas te regresamos una propuesta con contenido adaptado a tu industria, calendario y costo."
+    primary={{ label: 'Solicitar propuesta', href: '/contacto/' }}
+  />
+</BaseLayout>
+
+<style>
+  .program {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: var(--space-xl);
+    padding-block: var(--space-xl);
+    border-top: 1px solid var(--border);
+  }
+  .program:first-child { border-top: none; padding-top: 0; }
+  .pr-head {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    position: sticky;
+    top: 100px;
+    align-self: start;
+  }
+  .pr-code {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    color: var(--accent-7);
+    padding: 0.25rem 0.6rem;
+    border: 1px solid var(--accent-3);
+    background: var(--accent-0);
+    border-radius: 999px;
+    align-self: flex-start;
+    font-weight: 500;
+  }
+  .pr-meta {
+    font-size: 0.82rem;
+    color: var(--text-3);
+    line-height: 1.4;
+  }
+  .pr-title {
+    font-size: var(--step-3);
+    font-weight: 640;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    max-width: 22ch;
+  }
+  .pr-lede {
+    font-size: var(--step-1);
+    color: var(--text-1);
+    line-height: 1.45;
+    margin-top: 0.75rem;
+    max-width: 50ch;
+    font-weight: 440;
+  }
+  .pr-tlabel {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-3);
+    margin-top: 1.5rem;
+    margin-bottom: 0.85rem;
+    font-weight: 600;
+  }
+  .pr-topics {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem 1.5rem;
+    max-width: 56rem;
+  }
+  .pr-topics li {
+    position: relative;
+    padding-left: 1.5rem;
+    color: var(--text-2);
+    font-size: 0.93rem;
+    line-height: 1.5;
+  }
+  .pr-topics li::before {
+    content: "";
+    position: absolute; left: 0; top: 0.6em;
+    width: 8px; height: 1px;
+    background: var(--accent-7);
+  }
+  @media (max-width: 880px) {
+    .program { grid-template-columns: 1fr; gap: 1rem; }
+    .pr-head { position: static; flex-direction: row; align-items: center; flex-wrap: wrap; }
+    .pr-topics { grid-template-columns: 1fr; }
+  }
+
+  .modality .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-2xl);
+    align-items: center;
+  }
+  .mod-media img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-3);
+  }
+  .mod-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.8rem; margin-top: 1rem; }
+  .mod-list li { padding-left: 1.5rem; position: relative; color: var(--text-2); line-height: 1.5; }
+  .mod-list li::before {
+    content: "";
+    position: absolute; left: 0; top: 0.65em;
+    width: 10px; height: 1px;
+    background: var(--accent-7);
+  }
+  .mod-list strong { color: var(--text-1); font-weight: 560; }
+  @media (max-width: 880px) { .modality .grid { grid-template-columns: 1fr; } }
+</style>

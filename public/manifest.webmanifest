@@ -1,0 +1,13 @@
+{
+  "name": "iAN — Inteligencia Artificial para Negocios",
+  "short_name": "iAN",
+  "description": "IA aplicada a empresas: agentes, automatización, capacitación e IA offline.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#131419",
+  "lang": "es-MX",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

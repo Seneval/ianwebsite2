@@ -1,0 +1,194 @@
+- generic [active] [ref=e1]:
+  - link "Saltar al contenido" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "iAN — Inteligencia Artificial para Negocios" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e7]
+        - generic [ref=e10]:
+          - generic [ref=e11]: iAN
+          - generic [ref=e12]: Inteligencia Artificial para Negocios
+      - navigation "Principal" [ref=e13]:
+        - link "Servicios" [ref=e14] [cursor=pointer]:
+          - /url: /servicios/
+        - link "Proceso" [ref=e15] [cursor=pointer]:
+          - /url: /proceso/
+        - link "IA Offline" [ref=e16] [cursor=pointer]:
+          - /url: /ia-offline/
+        - link "Cursos" [ref=e17] [cursor=pointer]:
+          - /url: /cursos/
+        - link "Blog" [ref=e18] [cursor=pointer]:
+          - /url: /blog/
+        - link "Contacto" [ref=e19] [cursor=pointer]:
+          - /url: /contacto/
+      - link "Agenda una llamada →" [ref=e21] [cursor=pointer]:
+        - /url: /contacto/
+    - text: →
+  - main [ref=e22]:
+    - generic [ref=e24]:
+      - generic [ref=e25]: IA Offline · On-Premise
+      - heading "Cuando tu información no puede salir a la nube." [level=1] [ref=e26]
+      - paragraph [ref=e27]: Implementamos modelos de IA que viven dentro de tu infraestructura. Ningún expediente, historia clínica o archivo sensible cruza el perímetro de tu organización.
+      - generic [ref=e28]:
+        - link "Hablemos de tu caso →" [ref=e29] [cursor=pointer]:
+          - /url: /contacto/
+        - link "Ver Datasilo →" [ref=e30] [cursor=pointer]:
+          - /url: https://datasilo.mx
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - generic [ref=e34]: ¿Para quién?
+        - heading "Si tu información es regulada, sensible o estratégica — este servicio es para ti." [level=2] [ref=e35]
+        - paragraph [ref=e36]: Algunos clientes típicos de nuestra práctica offline.
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - heading "Despachos legales" [level=3] [ref=e39]
+          - paragraph [ref=e40]: Búsqueda semántica sobre jurisprudencia interna, borradores de escritos, análisis de contratos y due diligence — con el secreto profesional intacto.
+        - generic [ref=e41]:
+          - heading "Consultorios y clínicas" [level=3] [ref=e42]
+          - paragraph [ref=e43]: Asistentes clínicos, resumen de historias, ayuda en documentación y cumplimiento de NOM-024 sin enviar datos de pacientes a terceros.
+        - generic [ref=e44]:
+          - heading "Despachos contables y fiscales" [level=3] [ref=e45]
+          - paragraph [ref=e46]: Procesamiento de documentos contables, conciliaciones, respuestas al SAT y revisión de contratos — con la confidencialidad que tus clientes esperan.
+        - generic [ref=e47]:
+          - heading "Servicios financieros" [level=3] [ref=e48]
+          - paragraph [ref=e49]: Análisis de portafolio, generación de reportes regulatorios, soporte a comités de crédito y riesgo — cumpliendo CNBV, Banxico y políticas internas.
+        - generic [ref=e50]:
+          - heading "Manufactura y propiedad intelectual" [level=3] [ref=e51]
+          - paragraph [ref=e52]: Documentación de procesos, búsqueda sobre fichas técnicas y know-how, sin exponer secretos industriales a modelos de terceros.
+        - generic [ref=e53]:
+          - heading "Gobierno y entidades públicas" [level=3] [ref=e54]
+          - paragraph [ref=e55]: Asistentes sobre normativa y archivos internos, respetando LGPDPPSO y políticas de soberanía de datos.
+    - generic [ref=e57]:
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - generic [ref=e60]: Arquitectura
+          - heading "Todo dentro de tu perímetro. Nada afuera." [level=2] [ref=e61]
+          - paragraph [ref=e62]: El diagrama cambia según tu caso, pero el principio no.
+        - list [ref=e63]:
+          - listitem [ref=e64]:
+            - strong [ref=e65]: Modelos locales.
+            - text: Llama 3, Qwen, Mistral, DeepSeek y variantes especializadas, ajustadas a tu dominio.
+          - listitem [ref=e66]:
+            - strong [ref=e67]: RAG privado.
+            - text: Tus documentos, indexados vectorialmente dentro de tu infraestructura. Sin APIs externas.
+          - listitem [ref=e68]:
+            - strong [ref=e69]: Interfaces familiares.
+            - text: Chat tipo ChatGPT para tu equipo, API para tus sistemas internos.
+          - listitem [ref=e70]:
+            - strong [ref=e71]: Hardware a medida.
+            - text: Desde una workstation con GPU hasta racks completos, según volumen y concurrencia.
+          - listitem [ref=e72]:
+            - strong [ref=e73]: Auditoría completa.
+            - text: Cada consulta queda registrada localmente para cumplimiento y revisión.
+          - listitem [ref=e74]:
+            - strong [ref=e75]: Actualización controlada.
+            - text: Tú decides cuándo y con qué modelos actualizar. Sin sorpresas.
+      - 'figure "Despliegue típico: GPU A/H-series en colocación mexicana." [ref=e76]':
+        - img "Rack de servidores on-premise corriendo modelos de IA privados" [ref=e77]
+        - generic [ref=e78]: "Despliegue típico: GPU A/H-series en colocación mexicana."
+    - generic [ref=e81]:
+      - generic [ref=e82]:
+        - generic [ref=e83]: Línea hermana
+        - heading "Apoyado por Datasilo." [level=2] [ref=e84]
+        - paragraph [ref=e85]:
+          - strong [ref=e86]: Datasilo
+          - text: "es nuestra línea especializada en infraestructura para IA privada: hardware, racks, software base y mantenimiento. Si necesitas que la solución venga llave en mano — desde el servidor hasta el modelo afinado — Datasilo lo resuelve."
+        - link "Ir a Datasilo →" [ref=e87] [cursor=pointer]:
+          - /url: https://datasilo.mx
+      - generic [ref=e88]:
+        - generic [ref=e89]:
+          - generic [ref=e90]: 100%
+          - generic [ref=e91]: de los datos permanecen en tu infraestructura.
+        - generic [ref=e92]:
+          - generic [ref=e93]: "0"
+          - generic [ref=e94]: llamadas a APIs de terceros durante operación.
+    - generic [ref=e97]:
+      - generic [ref=e98]:
+        - heading "Evaluemos tu caso sin compromiso." [level=2] [ref=e99]
+        - paragraph [ref=e100]: En 30 minutos sabremos si IA offline aplica, qué modelo tiene sentido y qué infraestructura necesitas. Si tu caso se resuelve mejor en la nube, también te lo decimos.
+      - generic [ref=e101]:
+        - link "Agenda una llamada →" [ref=e102] [cursor=pointer]:
+          - /url: /contacto/
+        - link "Ver Datasilo →" [ref=e103] [cursor=pointer]:
+          - /url: https://datasilo.mx
+  - contentinfo [ref=e104]:
+    - generic [ref=e105]:
+      - generic [ref=e106]:
+        - link "iAN — Inteligencia Artificial para Negocios" [ref=e107] [cursor=pointer]:
+          - /url: /
+          - img [ref=e109]
+          - generic [ref=e112]:
+            - generic [ref=e113]: iAN
+            - generic [ref=e114]: Inteligencia Artificial para Negocios
+        - paragraph [ref=e115]: Convertimos la IA en ventaja operativa. Consultoría, agentes e implementaciones a la medida para empresas en México y Latinoamérica.
+        - generic [ref=e116]: Agendas abiertas 2026
+      - generic [ref=e117]:
+        - heading "Servicios" [level=4] [ref=e118]
+        - list [ref=e119]:
+          - listitem [ref=e120]:
+            - link "Agentes de IA" [ref=e121] [cursor=pointer]:
+              - /url: /servicios/#agentes
+          - listitem [ref=e122]:
+            - link "Eficiencia con IA" [ref=e123] [cursor=pointer]:
+              - /url: /servicios/#eficiencia
+          - listitem [ref=e124]:
+            - link "Capacitación corporativa" [ref=e125] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e126]:
+            - link "IA Offline / On-Premise" [ref=e127] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e128]:
+            - link "Diagnóstico IA" [ref=e129] [cursor=pointer]:
+              - /url: /servicios/#auditoria
+      - generic [ref=e130]:
+        - heading "Empresa" [level=4] [ref=e131]
+        - list [ref=e132]:
+          - listitem [ref=e133]:
+            - link "Servicios" [ref=e134] [cursor=pointer]:
+              - /url: /servicios/
+          - listitem [ref=e135]:
+            - link "Proceso" [ref=e136] [cursor=pointer]:
+              - /url: /proceso/
+          - listitem [ref=e137]:
+            - link "IA Offline" [ref=e138] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e139]:
+            - link "Cursos" [ref=e140] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e141]:
+            - link "Blog" [ref=e142] [cursor=pointer]:
+              - /url: /blog/
+          - listitem [ref=e143]:
+            - link "Contacto" [ref=e144] [cursor=pointer]:
+              - /url: /contacto/
+      - generic [ref=e145]:
+        - heading "Contacto" [level=4] [ref=e146]
+        - list [ref=e147]:
+          - listitem [ref=e148]:
+            - link "hola@inteligenciaartificialparanegocios.com" [ref=e149] [cursor=pointer]:
+              - /url: mailto:hola@inteligenciaartificialparanegocios.com
+          - listitem [ref=e150]:
+            - link "Agenda una llamada" [ref=e151] [cursor=pointer]:
+              - /url: /contacto/
+          - listitem [ref=e152]:
+            - link "Datasilo →" [ref=e153] [cursor=pointer]:
+              - /url: https://datasilo.mx
+    - generic [ref=e154]:
+      - paragraph [ref=e155]: © 2026 Inteligencia Artificial para Negocios. Todos los derechos reservados.
+      - paragraph [ref=e156]: Ciudad de México · México
+  - generic [ref=e159]:
+    - button "Menu" [ref=e160]:
+      - img [ref=e162]
+      - generic: Menu
+    - button "Inspect" [ref=e166]:
+      - img [ref=e168]
+      - generic: Inspect
+    - button "Audit" [ref=e170]:
+      - generic [ref=e171]:
+        - img [ref=e172]
+        - img [ref=e175]
+      - generic: Audit
+    - button "Settings" [ref=e178]:
+      - img [ref=e180]
+      - generic: Settings

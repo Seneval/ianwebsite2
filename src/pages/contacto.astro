@@ -1,0 +1,176 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import { SITE } from '../consts';
+---
+
+<BaseLayout
+  title="Contacto — agenda tu llamada exploratoria"
+  description="30 minutos, sin costo. Nos cuentas tu operación y salimos con una lectura honesta de dónde la IA aporta valor en tu empresa. O a quién más acudir si no."
+>
+  <section class="ctc-hero grain mesh-bg">
+    <div class="container-x inner">
+      <div class="copy">
+        <span class="eyebrow reveal">Contacto</span>
+        <h1 class="reveal">Empecemos por una conversación.</h1>
+        <p class="lede reveal">
+          30 minutos por videollamada. Sin costo. Nos cuentas dónde aprieta el zapato
+          y salimos ambos con una lectura honesta de si tiene sentido trabajar juntos.
+        </p>
+        <ul class="benefits reveal">
+          <li>Diagnóstico verbal inmediato al final de la llamada.</li>
+          <li>Si no somos los indicados, te decimos quién sí puede serlo.</li>
+          <li>Cero presión comercial. Si hay fit, lo hay; si no, lo hay otro día.</li>
+        </ul>
+      </div>
+
+      <form class="form reveal" name="contacto" method="POST" data-netlify="true" action="/gracias/" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contacto" />
+        <p class="hp"><label>No llenar: <input name="bot-field" /></label></p>
+
+        <div class="row">
+          <label class="field">
+            <span>Nombre <em>*</em></span>
+            <input type="text" name="nombre" required autocomplete="name" />
+          </label>
+          <label class="field">
+            <span>Empresa</span>
+            <input type="text" name="empresa" autocomplete="organization" />
+          </label>
+        </div>
+
+        <div class="row">
+          <label class="field">
+            <span>Email <em>*</em></span>
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+          <label class="field">
+            <span>Teléfono / WhatsApp</span>
+            <input type="tel" name="telefono" autocomplete="tel" inputmode="tel" />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>¿Qué te interesa? <em>*</em></span>
+          <select name="interes" required>
+            <option value="">Selecciona una opción</option>
+            <option value="diagnostico">Diagnóstico operativo</option>
+            <option value="agentes">Agentes de IA a la medida</option>
+            <option value="eficiencia">Eficiencia con IA (Claude / GPT / Gemini)</option>
+            <option value="cursos">Capacitación corporativa</option>
+            <option value="offline">IA offline / on-premise</option>
+            <option value="optimizacion">Optimizar una implementación existente</option>
+            <option value="otro">Otro / no estoy seguro</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Cuéntanos brevemente <em>*</em></span>
+          <textarea name="mensaje" rows="5" required placeholder="Tamaño de empresa, industria, qué proceso duele más, qué has intentado antes..."></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-primary btn-arrow submit">Enviar mensaje</button>
+        <p class="fine">Te respondemos en menos de 1 día hábil. También puedes escribirnos directamente a <a href={`mailto:${SITE.contactEmail}`} class="link">{SITE.contactEmail}</a>.</p>
+      </form>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .ctc-hero {
+    padding-block: clamp(3rem, 7vw, 6rem);
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-2xl);
+    align-items: start;
+    position: relative;
+    z-index: 2;
+  }
+  .copy h1 {
+    font-size: var(--step-5);
+    font-weight: 640;
+    letter-spacing: -0.035em;
+    line-height: 1.02;
+    max-width: 16ch;
+    margin-top: 0.75rem;
+  }
+  .lede {
+    color: var(--text-2);
+    font-size: var(--step-1);
+    line-height: 1.45;
+    max-width: 44ch;
+    margin-top: 1.25rem;
+  }
+  .benefits {
+    list-style: none;
+    padding: 0;
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .benefits li {
+    padding-left: 1.5rem;
+    position: relative;
+    color: var(--text-1);
+    font-size: 0.96rem;
+    line-height: 1.5;
+  }
+  .benefits li::before {
+    content: "";
+    position: absolute; left: 0; top: 0.55em;
+    width: 10px; height: 1px;
+    background: var(--accent-7);
+  }
+
+  .form {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: clamp(1.25rem, 3vw, 2rem);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    box-shadow: var(--shadow-2);
+  }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  @media (max-width: 560px) { .row { grid-template-columns: 1fr; } }
+  .field { display: flex; flex-direction: column; gap: 0.35rem; }
+  .field span {
+    font-size: 0.82rem;
+    font-weight: 520;
+    color: var(--text-1);
+    letter-spacing: -0.005em;
+  }
+  .field em { color: var(--accent-7); font-style: normal; }
+  .field input, .field select, .field textarea {
+    width: 100%;
+    padding: 0.7rem 0.85rem;
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    color: var(--text-1);
+    background: var(--bg);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    transition: border-color 0.2s, box-shadow 0.2s;
+    min-height: 44px;
+  }
+  .field textarea { min-height: 100px; resize: vertical; }
+  .field input:focus-visible,
+  .field select:focus-visible,
+  .field textarea:focus-visible {
+    border-color: var(--accent);
+    outline: none;
+    box-shadow: 0 0 0 3px oklch(from var(--accent) l c h / 0.25);
+  }
+  .submit { align-self: flex-start; margin-top: 0.5rem; }
+  .fine { font-size: 0.82rem; color: var(--text-3); line-height: 1.55; }
+  .hp { position: absolute; left: -9999px; }
+
+  @media (max-width: 900px) { .inner { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,207 @@
+- generic [active] [ref=e1]:
+  - link "Saltar al contenido" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "iAN — Inteligencia Artificial para Negocios" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e7]
+        - generic [ref=e10]:
+          - generic [ref=e11]: iAN
+          - generic [ref=e12]: Inteligencia Artificial para Negocios
+      - navigation "Principal" [ref=e13]:
+        - link "Servicios" [ref=e14] [cursor=pointer]:
+          - /url: /servicios/
+        - link "Proceso" [ref=e15] [cursor=pointer]:
+          - /url: /proceso/
+        - link "IA Offline" [ref=e16] [cursor=pointer]:
+          - /url: /ia-offline/
+        - link "Cursos" [ref=e17] [cursor=pointer]:
+          - /url: /cursos/
+        - link "Blog" [ref=e18] [cursor=pointer]:
+          - /url: /blog/
+        - link "Contacto" [ref=e19] [cursor=pointer]:
+          - /url: /contacto/
+      - link "Agenda una llamada →" [ref=e21] [cursor=pointer]:
+        - /url: /contacto/
+    - text: →
+  - main [ref=e22]:
+    - generic [ref=e24]:
+      - generic [ref=e25]: Servicios
+      - heading "Seis formas concretas de convertir IA en ventaja operativa." [level=1] [ref=e26]
+      - paragraph [ref=e27]: Cada servicio se puede contratar por separado o como parte de un plan de adopción. Todos comienzan con un diagnóstico operativo — implementamos donde realmente mueve la aguja.
+      - generic [ref=e28]:
+        - link "Agendar diagnóstico →" [ref=e29] [cursor=pointer]:
+          - /url: /contacto/
+        - link "Ver el proceso" [ref=e30] [cursor=pointer]:
+          - /url: /proceso/
+    - generic [ref=e32]:
+      - article [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e35]: "01"
+          - generic [ref=e36]: Implementación · 4-10 semanas
+        - generic [ref=e37]:
+          - heading "Agentes de IA a la medida" [level=2] [ref=e38]
+          - paragraph [ref=e39]: No chatbots que responden preguntas — trabajadores digitales que completan tareas fin-a-fin dentro de tus sistemas.
+          - paragraph [ref=e40]: Diseñamos y desplegamos agentes que leen correos, consultan tu CRM, completan trámites, generan reportes, dan seguimiento a leads o procesan facturas. Se integran con las herramientas que ya usas (Google Workspace, Microsoft 365, HubSpot, Salesforce, SAP, SAT, ERPs propios) y se miden por tareas completadas, no por interacciones.
+          - list [ref=e41]:
+            - listitem [ref=e42]: Arquitectura multi-agente con orquestación, memoria y herramientas.
+            - listitem [ref=e43]: Integración con APIs y sistemas internos (OAuth, webhooks, RPA cuando aplica).
+            - listitem [ref=e44]: "Observabilidad: cada ejecución queda trazada para auditoría y mejora."
+            - listitem [ref=e45]: Criterios de handoff a humano cuando el agente no tiene confianza suficiente.
+      - article [ref=e46]:
+        - generic [ref=e47]:
+          - generic [ref=e48]: "02"
+          - generic [ref=e49]: Workflow · 2-4 semanas
+        - generic [ref=e50]:
+          - heading "Eficiencia con IA en el día a día" [level=2] [ref=e51]
+          - paragraph [ref=e52]: Sacar partido real a Claude, Gemini, GPT y Copilot dentro de tu operación sin volverlo una distracción.
+          - paragraph [ref=e53]: "No basta con \"darles acceso\". Construimos playbooks y prompts por rol (ventas, legal, marketing, RRHH, atención a clientes, finanzas), plantillas que viven dentro de sus herramientas y una capa de gobierno: quién puede hacer qué, con qué modelos y qué información."
+          - list [ref=e54]:
+            - listitem [ref=e55]: Playbooks por área con prompts, flujos y controles de calidad.
+            - listitem [ref=e56]: Selección y gobierno de modelos (Claude, Gemini, GPT o mezcla).
+            - listitem [ref=e57]: Plantillas de prompts versionadas y desplegadas a tu equipo.
+            - listitem [ref=e58]: "KPIs de adopción reales: medimos uso, no descargas."
+      - article [ref=e59]:
+        - generic [ref=e60]:
+          - generic [ref=e61]: "03"
+          - generic [ref=e62]: Capacitación · 1 día a 6 semanas
+        - generic [ref=e63]:
+          - heading "Capacitación corporativa en IA" [level=2] [ref=e64]
+          - paragraph [ref=e65]: Programas presenciales y remotos para que tu equipo use IA todos los días, no solo cuando se acuerda.
+          - paragraph [ref=e66]: "Diseñamos tres niveles: básico para colaboradores operativos, avanzado para power-users y ejecutivo para dueños y C-level. Cada programa se construye sobre tus procesos reales: los ejercicios son cosas que tu equipo hace de verdad en el trabajo."
+          - list [ref=e67]:
+            - listitem [ref=e68]: "Nivel básico: alfabetización aplicada al puesto de cada persona."
+            - listitem [ref=e69]: "Nivel avanzado: automatizaciones, agentes ligeros, integración con herramientas."
+            - listitem [ref=e70]: "Nivel ejecutivo: decisiones de adopción, riesgo, proveedores y gobernanza."
+            - listitem [ref=e71]: Sesiones en español y en inglés. Online o presencial en CDMX y MTY.
+      - article [ref=e72]:
+        - generic [ref=e73]:
+          - generic [ref=e74]: "04"
+          - generic [ref=e75]: On-Premise · 6-14 semanas
+        - generic [ref=e76]:
+          - heading "IA Offline para datos sensibles" [level=2] [ref=e77]
+          - paragraph [ref=e78]: "Cuando tu información no puede salir de tu infraestructura: modelos abiertos corriendo dentro de tu perímetro."
+          - paragraph [ref=e79]: Despachos legales, consultorios, contables, auditores, gobierno y cualquier empresa regulada. Desplegamos modelos open-source (Llama, Qwen, Mistral) dentro de tus servidores o en colocación en México. Con RAG privado sobre tus documentos y cero envío a la nube pública.
+          - list [ref=e80]:
+            - listitem [ref=e81]: Selección de modelo por caso de uso y hardware disponible.
+            - listitem [ref=e82]: RAG privado sobre archivos, SharePoint, Drive, base de datos interna.
+            - listitem [ref=e83]: Interfaces tipo chat para tu equipo, API para tus sistemas.
+            - listitem [ref=e84]:
+              - text: "Línea hermana:"
+              - link "Datasilo" [ref=e85] [cursor=pointer]:
+                - /url: https://datasilo.mx
+              - text: — hardware y software especializado.
+      - article [ref=e86]:
+        - generic [ref=e87]:
+          - generic [ref=e88]: "05"
+          - generic [ref=e89]: Diagnóstico · 1-3 semanas
+        - generic [ref=e90]:
+          - heading "Diagnóstico e inmersión operativa" [level=2] [ref=e91]
+          - paragraph [ref=e92]: "Antes de implementar nada: entramos a tu operación a entender qué vale la pena automatizar — y qué no."
+          - paragraph [ref=e93]: "Es la puerta de entrada más común: una inmersión corta donde mapeamos procesos, entrevistamos áreas clave, revisamos sistemas y salimos con un menú priorizado de oportunidades. Cada recomendación lleva estimación de impacto, esfuerzo y riesgo."
+          - list [ref=e94]:
+            - listitem [ref=e95]: Entrevistas con 5 a 15 personas clave de tu organización.
+            - listitem [ref=e96]: Mapeo de procesos y detección de cuellos de botella.
+            - listitem [ref=e97]: Menú priorizado por ROI, esfuerzo y sensibilidad de datos.
+            - listitem [ref=e98]: Entregable ejecutivo + taller de decisión con el liderazgo.
+      - article [ref=e99]:
+        - generic [ref=e100]:
+          - generic [ref=e101]: "06"
+          - generic [ref=e102]: Continuidad · 2-6 semanas
+        - generic [ref=e103]:
+          - heading "Optimización de implementaciones existentes" [level=2] [ref=e104]
+          - paragraph [ref=e105]: ¿Ya invertiste en IA y no rinde? Auditamos y afinamos sin tirar lo que ya hiciste.
+          - paragraph [ref=e106]: Revisamos prompts, cadenas de agentes, arquitectura RAG, integraciones, gobernanza y adopción. Identificamos qué está matando la calidad o la eficiencia y lo corregimos. En varios proyectos hemos recuperado implementaciones que se consideraban fallidas.
+          - list [ref=e107]:
+            - listitem [ref=e108]: "Auditoría técnica: prompts, flows, modelos, pipelines de RAG."
+            - listitem [ref=e109]: "Auditoría de adopción: por qué el equipo no lo usa — la respuesta suele ser UX, no IA."
+            - listitem [ref=e110]: Plan de fixes priorizado con costo-beneficio.
+            - listitem [ref=e111]: Acompañamiento hasta que los KPIs se recuperan.
+    - generic [ref=e114]:
+      - generic [ref=e115]:
+        - heading "¿Cuál de estos te aplica hoy?" [level=2] [ref=e116]
+        - paragraph [ref=e117]: Si no estás seguro, la llamada exploratoria es gratuita. 30 minutos y salimos ambos con claridad — implementemos contigo o no.
+      - generic [ref=e118]:
+        - link "Agenda una llamada →" [ref=e119] [cursor=pointer]:
+          - /url: /contacto/
+        - link "Ver el proceso" [ref=e120] [cursor=pointer]:
+          - /url: /proceso/
+  - contentinfo [ref=e121]:
+    - generic [ref=e122]:
+      - generic [ref=e123]:
+        - link "iAN — Inteligencia Artificial para Negocios" [ref=e124] [cursor=pointer]:
+          - /url: /
+          - img [ref=e126]
+          - generic [ref=e129]:
+            - generic [ref=e130]: iAN
+            - generic [ref=e131]: Inteligencia Artificial para Negocios
+        - paragraph [ref=e132]: Convertimos la IA en ventaja operativa. Consultoría, agentes e implementaciones a la medida para empresas en México y Latinoamérica.
+        - generic [ref=e133]: Agendas abiertas 2026
+      - generic [ref=e134]:
+        - heading "Servicios" [level=4] [ref=e135]
+        - list [ref=e136]:
+          - listitem [ref=e137]:
+            - link "Agentes de IA" [ref=e138] [cursor=pointer]:
+              - /url: /servicios/#agentes
+          - listitem [ref=e139]:
+            - link "Eficiencia con IA" [ref=e140] [cursor=pointer]:
+              - /url: /servicios/#eficiencia
+          - listitem [ref=e141]:
+            - link "Capacitación corporativa" [ref=e142] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e143]:
+            - link "IA Offline / On-Premise" [ref=e144] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e145]:
+            - link "Diagnóstico IA" [ref=e146] [cursor=pointer]:
+              - /url: /servicios/#auditoria
+      - generic [ref=e147]:
+        - heading "Empresa" [level=4] [ref=e148]
+        - list [ref=e149]:
+          - listitem [ref=e150]:
+            - link "Servicios" [ref=e151] [cursor=pointer]:
+              - /url: /servicios/
+          - listitem [ref=e152]:
+            - link "Proceso" [ref=e153] [cursor=pointer]:
+              - /url: /proceso/
+          - listitem [ref=e154]:
+            - link "IA Offline" [ref=e155] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e156]:
+            - link "Cursos" [ref=e157] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e158]:
+            - link "Blog" [ref=e159] [cursor=pointer]:
+              - /url: /blog/
+          - listitem [ref=e160]:
+            - link "Contacto" [ref=e161] [cursor=pointer]:
+              - /url: /contacto/
+      - generic [ref=e162]:
+        - heading "Contacto" [level=4] [ref=e163]
+        - list [ref=e164]:
+          - listitem [ref=e165]:
+            - link "hola@inteligenciaartificialparanegocios.com" [ref=e166] [cursor=pointer]:
+              - /url: mailto:hola@inteligenciaartificialparanegocios.com
+          - listitem [ref=e167]:
+            - link "Agenda una llamada" [ref=e168] [cursor=pointer]:
+              - /url: /contacto/
+          - listitem [ref=e169]:
+            - link "Datasilo →" [ref=e170] [cursor=pointer]:
+              - /url: https://datasilo.mx
+    - generic [ref=e171]:
+      - paragraph [ref=e172]: © 2026 Inteligencia Artificial para Negocios. Todos los derechos reservados.
+      - paragraph [ref=e173]: Ciudad de México · México
+  - generic [ref=e176]:
+    - button "Menu" [ref=e177]:
+      - img [ref=e179]
+      - generic: Menu
+    - button "Inspect" [ref=e183]:
+      - img [ref=e185]
+      - generic: Inspect
+    - button "Audit" [ref=e187]:
+      - img [ref=e189]
+      - generic: Audit
+    - button "Settings" [ref=e192]:
+      - img [ref=e194]
+      - generic: Settings

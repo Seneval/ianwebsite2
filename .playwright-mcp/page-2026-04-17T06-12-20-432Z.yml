@@ -1,0 +1,267 @@
+- generic [active] [ref=e1]:
+  - link "Saltar al contenido" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "iAN — Inteligencia Artificial para Negocios" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img [ref=e7]
+        - generic [ref=e11]: iAN
+      - text: →
+      - button "Abrir menú" [ref=e12] [cursor=pointer]
+    - text: →
+  - main [ref=e16]:
+    - generic [ref=e18]:
+      - generic [ref=e19]: Consultoría · Implementación · Capacitación
+      - heading "Implementamos IA que mueve números, no presentaciones." [level=1] [ref=e20]:
+        - text: Implementamos IA que
+        - emphasis [ref=e21]: mueve números
+        - text: ","
+        - text: no presentaciones.
+      - paragraph [ref=e22]: Entramos a tu operación, identificamos los procesos que sí vale la pena automatizar y los dejamos corriendo. Con agentes, herramientas existentes o IA offline cuando tus datos no pueden salir a la nube.
+      - generic [ref=e23]:
+        - link "Agenda una llamada →" [ref=e24] [cursor=pointer]:
+          - /url: /contacto/
+        - link "Cómo trabajamos" [ref=e25] [cursor=pointer]:
+          - /url: /proceso/
+      - generic [ref=e26]:
+        - generic [ref=e27]: Cupos Q2 2026 abiertos
+        - generic [ref=e28]: Trabajamos con despachos legales, consultorios, e-commerce, manufactura y servicios financieros.
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - strong [ref=e33]: +40%
+        - generic [ref=e34]: tiempo liberado por colaborador al automatizar trabajo repetitivo bien escogido.
+      - generic [ref=e35]:
+        - strong [ref=e36]: 3-6 sem
+        - generic [ref=e37]: desde la llamada inicial al primer agente productivo corriendo en tu operación.
+      - generic [ref=e38]:
+        - strong [ref=e39]: 100%
+        - generic [ref=e40]: de las implementaciones sensibles viven en infraestructura que tú controlas.
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]: Qué hacemos
+        - heading "Seis formas concretas en las que convertimos IA en resultados" [level=2] [ref=e45]
+        - paragraph [ref=e46]: "Cada servicio arranca con una inmersión operativa: primero entendemos cómo funciona tu negocio, luego recomendamos y después ejecutamos. Nunca al revés."
+      - generic [ref=e47]:
+        - link "Implementación Agentes de IA a la medida Agentes autónomos que leen correos, consultan tus sistemas, completan trámites y entregan tareas fin-a-fin. No chatbots — trabajadores digitales. Saber más" [ref=e48] [cursor=pointer]:
+          - /url: /servicios/#agentes
+          - generic [ref=e49]:
+            - img [ref=e51]
+            - generic [ref=e57]: Implementación
+          - heading "Agentes de IA a la medida" [level=3] [ref=e58]
+          - paragraph [ref=e59]: Agentes autónomos que leen correos, consultan tus sistemas, completan trámites y entregan tareas fin-a-fin. No chatbots — trabajadores digitales.
+          - generic [ref=e60]:
+            - text: Saber más
+            - generic [ref=e61]: →
+        - 'link "Workflow Eficiencia con IA Integramos Claude, Gemini o GPT en el día a día de cada área: redacción, investigación, análisis, minutas, reportes. Con playbooks específicos por rol. Saber más" [ref=e62] [cursor=pointer]':
+          - /url: /servicios/#eficiencia
+          - generic [ref=e63]:
+            - img [ref=e65]
+            - generic [ref=e68]: Workflow
+          - heading "Eficiencia con IA" [level=3] [ref=e69]
+          - paragraph [ref=e70]: "Integramos Claude, Gemini o GPT en el día a día de cada área: redacción, investigación, análisis, minutas, reportes. Con playbooks específicos por rol."
+          - generic [ref=e71]:
+            - text: Saber más
+            - generic [ref=e72]: →
+        - link "Cursos Capacitación corporativa Cursos presenciales y remotos para empleados, equipo ejecutivo y dueños. Diseñados a tu industria, con ejercicios aplicados a tus procesos reales. Saber más" [ref=e73] [cursor=pointer]:
+          - /url: /cursos/
+          - generic [ref=e74]:
+            - img [ref=e76]
+            - generic [ref=e79]: Cursos
+          - heading "Capacitación corporativa" [level=3] [ref=e80]
+          - paragraph [ref=e81]: Cursos presenciales y remotos para empleados, equipo ejecutivo y dueños. Diseñados a tu industria, con ejercicios aplicados a tus procesos reales.
+          - generic [ref=e82]:
+            - text: Saber más
+            - generic [ref=e83]: →
+        - link "Datos sensibles IA Offline / On-Premise Para abogados, consultorios médicos, contables y cualquier empresa con datos sensibles. Modelos corriendo dentro de tu infraestructura, sin enviar nada a la nube. Saber más" [ref=e84] [cursor=pointer]:
+          - /url: /ia-offline/
+          - generic [ref=e85]:
+            - img [ref=e87]
+            - generic [ref=e92]: Datos sensibles
+          - heading "IA Offline / On-Premise" [level=3] [ref=e93]
+          - paragraph [ref=e94]: Para abogados, consultorios médicos, contables y cualquier empresa con datos sensibles. Modelos corriendo dentro de tu infraestructura, sin enviar nada a la nube.
+          - generic [ref=e95]:
+            - text: Saber más
+            - generic [ref=e96]: →
+        - link "Descubrimiento Diagnóstico IA Inmersión de 3 a 10 días en tu operación. Salimos con un menú priorizado de automatizaciones y una proyección honesta del retorno. Saber más" [ref=e97] [cursor=pointer]:
+          - /url: /servicios/#auditoria
+          - generic [ref=e98]:
+            - img [ref=e100]
+            - generic [ref=e103]: Descubrimiento
+          - heading "Diagnóstico IA" [level=3] [ref=e104]
+          - paragraph [ref=e105]: Inmersión de 3 a 10 días en tu operación. Salimos con un menú priorizado de automatizaciones y una proyección honesta del retorno.
+          - generic [ref=e106]:
+            - text: Saber más
+            - generic [ref=e107]: →
+        - link "Continuidad Optimización de implementaciones ¿Ya invertiste en IA y no rinde? Auditamos lo existente — prompts, agentes, RAG, integraciones — y lo ponemos en forma sin reescribir desde cero. Saber más" [ref=e108] [cursor=pointer]:
+          - /url: /servicios/#optimizacion
+          - generic [ref=e109]:
+            - img [ref=e111]
+            - generic [ref=e113]: Continuidad
+          - heading "Optimización de implementaciones" [level=3] [ref=e114]
+          - paragraph [ref=e115]: ¿Ya invertiste en IA y no rinde? Auditamos lo existente — prompts, agentes, RAG, integraciones — y lo ponemos en forma sin reescribir desde cero.
+          - generic [ref=e116]:
+            - text: Saber más
+            - generic [ref=e117]: →
+    - generic [ref=e119]:
+      - generic [ref=e120]:
+        - generic [ref=e121]:
+          - generic [ref=e122]: Cómo trabajamos
+          - heading "Primero entendemos. Luego automatizamos." [level=2] [ref=e123]
+          - paragraph [ref=e124]: La mayoría de proyectos de IA fracasan porque alguien propuso una herramienta antes de entender el problema. Nosotros hacemos lo contrario.
+        - list [ref=e125]:
+          - listitem [ref=e126]:
+            - generic [ref=e127]: "01"
+            - generic [ref=e128]:
+              - strong [ref=e129]: Llamada exploratoria
+              - paragraph [ref=e130]: 30 minutos. Nos cuentas dónde aprieta el zapato y si hay fit.
+          - listitem [ref=e131]:
+            - generic [ref=e132]: "02"
+            - generic [ref=e133]:
+              - strong [ref=e134]: Inmersión operativa
+              - paragraph [ref=e135]: "Entramos hasta la cocina: mapeamos procesos, entrevistamos equipos, revisamos sistemas."
+          - listitem [ref=e136]:
+            - generic [ref=e137]: "03"
+            - generic [ref=e138]:
+              - strong [ref=e139]: Menú priorizado
+              - paragraph [ref=e140]: Te presentamos oportunidades ordenadas por impacto, esfuerzo y riesgo. Tú decides qué va.
+          - listitem [ref=e141]:
+            - generic [ref=e142]: "04"
+            - generic [ref=e143]:
+              - strong [ref=e144]: Implementación
+              - paragraph [ref=e145]: Ejecutamos. Lanzamos el primer agente productivo en semanas, no trimestres.
+          - listitem [ref=e146]:
+            - generic [ref=e147]: "05"
+            - generic [ref=e148]:
+              - strong [ref=e149]: Acompañamiento
+              - paragraph [ref=e150]: Capacitamos a tu equipo y afinamos. La IA que no se usa todos los días no sirvió.
+        - link "Ver el proceso completo →" [ref=e152] [cursor=pointer]:
+          - /url: /proceso/
+      - figure "Inmersión con equipo de operaciones — sesión tipo." [ref=e153]:
+        - img "Dos personas revisando un proceso en una laptop durante una reunión de trabajo" [ref=e154]
+        - generic [ref=e155]: Inmersión con equipo de operaciones — sesión tipo.
+    - generic [ref=e158]:
+      - generic [ref=e159]:
+        - generic [ref=e160]: IA Offline / On-Premise
+        - heading "Cuando tu información no puede salir a la nube." [level=2] [ref=e161]:
+          - text: Cuando tu información
+          - emphasis [ref=e162]: no puede
+          - text: salir a la nube.
+        - paragraph [ref=e163]: "Despachos legales, consultorios, contabilidad, auditoría y cualquier empresa regulada: implementamos modelos de IA corriendo dentro de tu infraestructura. Los datos nunca cruzan la puerta."
+        - list [ref=e164]:
+          - listitem [ref=e165]: Modelos open-source (Llama, Qwen, Mistral) ajustados a tu dominio.
+          - listitem [ref=e166]: RAG privado sobre tus documentos, cero envío a terceros.
+          - listitem [ref=e167]: Infraestructura en tus servidores o en colocación mexicana.
+          - listitem [ref=e168]:
+            - text: Apoyado por nuestra línea especializada
+            - link "Datasilo" [ref=e169] [cursor=pointer]:
+              - /url: https://datasilo.mx
+            - text: .
+        - generic [ref=e170]:
+          - link "IA offline para tu empresa →" [ref=e171] [cursor=pointer]:
+            - /url: /ia-offline/
+          - link "Datasilo →" [ref=e172] [cursor=pointer]:
+            - /url: https://datasilo.mx
+      - figure [ref=e173]:
+        - img "Rack de servidores on-premise con luces verdes encendidas" [ref=e174]
+    - generic [ref=e176]:
+      - generic [ref=e177]:
+        - generic [ref=e178]: Preguntas frecuentes
+        - heading "Lo que más nos preguntan antes de firmar." [level=2] [ref=e179]
+      - generic [ref=e180]:
+        - group [ref=e181]:
+          - generic "¿En cuánto tiempo vemos resultados con IA? +" [ref=e182] [cursor=pointer]
+          - paragraph [ref=e183]: Los primeros entregables operativos se lanzan entre la semana 2 y la 6, dependiendo de la complejidad. La inmersión inicial dura entre 3 y 10 días hábiles y es donde validamos qué procesos vale la pena automatizar antes de escribir una sola línea de código.
+        - group [ref=e184]:
+          - generic "¿Puedo usar IA si mi información es confidencial? +" [ref=e185] [cursor=pointer]
+        - group [ref=e186]:
+          - generic "¿Trabajan con empresas pequeñas o solo corporativos? +" [ref=e187] [cursor=pointer]
+        - group [ref=e188]:
+          - generic "¿Qué modelos de IA utilizan? +" [ref=e189] [cursor=pointer]
+        - group [ref=e190]:
+          - generic "¿Capacitan a nuestro equipo después de implementar? +" [ref=e191] [cursor=pointer]
+    - generic [ref=e194]:
+      - generic [ref=e195]:
+        - heading "Agenda una llamada exploratoria" [level=2] [ref=e196]
+        - paragraph [ref=e197]: 30 minutos. Sin costo. Salimos con una lectura honesta de qué vale la pena automatizar en tu operación y qué no.
+      - generic [ref=e198]:
+        - link "Agenda una llamada →" [ref=e199] [cursor=pointer]:
+          - /url: /contacto/
+        - link "Ver el proceso" [ref=e200] [cursor=pointer]:
+          - /url: /proceso/
+  - contentinfo [ref=e201]:
+    - generic [ref=e202]:
+      - generic [ref=e203]:
+        - link "iAN — Inteligencia Artificial para Negocios" [ref=e204] [cursor=pointer]:
+          - /url: /
+          - img [ref=e206]
+          - generic [ref=e210]: iAN
+        - paragraph [ref=e211]: Convertimos la IA en ventaja operativa. Consultoría, agentes e implementaciones a la medida para empresas en México y Latinoamérica.
+        - generic [ref=e212]: Agendas abiertas 2026
+      - generic [ref=e213]:
+        - heading "Servicios" [level=4] [ref=e214]
+        - list [ref=e215]:
+          - listitem [ref=e216]:
+            - link "Agentes de IA" [ref=e217] [cursor=pointer]:
+              - /url: /servicios/#agentes
+          - listitem [ref=e218]:
+            - link "Eficiencia con IA" [ref=e219] [cursor=pointer]:
+              - /url: /servicios/#eficiencia
+          - listitem [ref=e220]:
+            - link "Capacitación corporativa" [ref=e221] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e222]:
+            - link "IA Offline / On-Premise" [ref=e223] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e224]:
+            - link "Diagnóstico IA" [ref=e225] [cursor=pointer]:
+              - /url: /servicios/#auditoria
+      - generic [ref=e226]:
+        - heading "Empresa" [level=4] [ref=e227]
+        - list [ref=e228]:
+          - listitem [ref=e229]:
+            - link "Servicios" [ref=e230] [cursor=pointer]:
+              - /url: /servicios/
+          - listitem [ref=e231]:
+            - link "Proceso" [ref=e232] [cursor=pointer]:
+              - /url: /proceso/
+          - listitem [ref=e233]:
+            - link "IA Offline" [ref=e234] [cursor=pointer]:
+              - /url: /ia-offline/
+          - listitem [ref=e235]:
+            - link "Cursos" [ref=e236] [cursor=pointer]:
+              - /url: /cursos/
+          - listitem [ref=e237]:
+            - link "Blog" [ref=e238] [cursor=pointer]:
+              - /url: /blog/
+          - listitem [ref=e239]:
+            - link "Contacto" [ref=e240] [cursor=pointer]:
+              - /url: /contacto/
+      - generic [ref=e241]:
+        - heading "Contacto" [level=4] [ref=e242]
+        - list [ref=e243]:
+          - listitem [ref=e244]:
+            - link "hola@inteligenciaartificialparanegocios.com" [ref=e245] [cursor=pointer]:
+              - /url: mailto:hola@inteligenciaartificialparanegocios.com
+          - listitem [ref=e246]:
+            - link "Agenda una llamada" [ref=e247] [cursor=pointer]:
+              - /url: /contacto/
+          - listitem [ref=e248]:
+            - link "Datasilo →" [ref=e249] [cursor=pointer]:
+              - /url: https://datasilo.mx
+    - generic [ref=e250]:
+      - paragraph [ref=e251]: © 2026 Inteligencia Artificial para Negocios. Todos los derechos reservados.
+      - paragraph [ref=e252]: Ciudad de México · México
+  - generic [ref=e255]:
+    - button "Menu" [ref=e256]:
+      - img [ref=e258]
+      - generic: Menu
+    - button "Inspect" [ref=e262]:
+      - img [ref=e264]
+      - generic: Inspect
+    - button "Audit" [ref=e266]:
+      - img [ref=e268]
+      - generic: Audit
+    - button "Settings" [ref=e271]:
+      - img [ref=e273]
+      - generic: Settings

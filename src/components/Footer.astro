@@ -1,0 +1,108 @@
+---
+import Logo from './Logo.astro';
+import { SITE, NAV } from '../consts';
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container-x footer-grid">
+    <div class="brand">
+      <Logo />
+      <p class="brand-copy">
+        Convertimos la IA en ventaja operativa. Consultoría, agentes e implementaciones
+        a la medida para empresas en México y Latinoamérica.
+      </p>
+      <div class="tag tag-live">Agendas abiertas 2026</div>
+    </div>
+
+    <div class="col">
+      <h4 class="col-title">Servicios</h4>
+      <ul>
+        <li><a href="/servicios/#agentes" class="flink">Agentes de IA</a></li>
+        <li><a href="/servicios/#eficiencia" class="flink">Eficiencia con IA</a></li>
+        <li><a href="/cursos/" class="flink">Capacitación corporativa</a></li>
+        <li><a href="/ia-offline/" class="flink">IA Offline / On-Premise</a></li>
+        <li><a href="/servicios/#auditoria" class="flink">Diagnóstico IA</a></li>
+      </ul>
+    </div>
+
+    <div class="col">
+      <h4 class="col-title">Empresa</h4>
+      <ul>
+        {NAV.map((item) => (
+          <li><a href={item.href} class="flink">{item.label}</a></li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="col">
+      <h4 class="col-title">Contacto</h4>
+      <ul>
+        <li><a href={`mailto:${SITE.contactEmail}`} class="flink">{SITE.contactEmail}</a></li>
+        <li><a href="/contacto/" class="flink">Agenda una llamada</a></li>
+        <li><a href="https://datasilo.mx" target="_blank" rel="noopener" class="flink">Datasilo →</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container-x bottom">
+    <p class="sm">© {year} {SITE.longName}. Todos los derechos reservados.</p>
+    <p class="sm">Ciudad de México · México</p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    margin-top: var(--space-3xl);
+    padding-top: var(--space-2xl);
+    padding-bottom: var(--space-l);
+    border-top: 1px solid var(--border);
+    background: var(--bg-subtle);
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: var(--space-xl);
+    padding-bottom: var(--space-xl);
+  }
+  .brand-copy {
+    color: var(--text-2);
+    font-size: 0.95rem;
+    margin: 1rem 0 1.2rem;
+    max-width: 36ch;
+    line-height: 1.55;
+  }
+  .col-title {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-3);
+    margin-bottom: 1rem;
+  }
+  .col ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.6rem; }
+  .flink {
+    color: var(--text-1);
+    font-size: 0.95rem;
+    font-weight: 460;
+    transition: color 0.2s;
+  }
+  .flink:hover { color: var(--accent-7); }
+  .bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: var(--space-l);
+    border-top: 1px solid var(--border);
+  }
+  .sm { font-size: 0.8rem; color: var(--text-3); }
+
+  @media (max-width: 880px) {
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .brand { grid-column: 1 / -1; }
+  }
+  @media (max-width: 480px) {
+    .footer-grid { grid-template-columns: 1fr; }
+    .bottom { flex-direction: column; align-items: flex-start; }
+  }
+</style>
