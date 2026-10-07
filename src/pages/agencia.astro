@@ -1,0 +1,325 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import CTASection from '../components/CTASection.astro';
+
+const serviceLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  serviceType: 'Prospección digital: compra y optimización de pauta en Meta, TikTok y Google',
+  name: 'Agencia iAN · Prospección digital',
+  provider: {
+    '@type': 'Organization',
+    name: 'iAN — Inteligencia Artificial para Negocios',
+    url: 'https://inteligenciaartificialparanegocios.com',
+  },
+  areaServed: { '@type': 'Country', name: 'México' },
+  description:
+    'Traemos clientes y prospectos calificados con pauta en Meta, TikTok y Google. Optimizaciones diarias, pruebas A/B, landings, analítica y manejo de la herramienta.',
+};
+
+const medios = [
+  {
+    n: '01',
+    title: 'Optimizaciones diarias',
+    body: 'Las campañas se revisan todos los días. Lo que trae prospectos recibe más presupuesto. Lo que no, se apaga.',
+  },
+  {
+    n: '02',
+    title: 'Pruebas A/B',
+    body: 'Varias versiones de cada anuncio y de cada página. Se mide cuál trae más prospectos al menor costo y esa se queda.',
+  },
+  {
+    n: '03',
+    title: 'Desarrollo de landings',
+    body: 'Páginas hechas para capturar el dato. Formulario corto, botón de WhatsApp y carga rápida en celular.',
+  },
+  {
+    n: '04',
+    title: 'Analítica',
+    body: 'Cada llamada, formulario y mensaje queda registrado con su origen y su costo. Así se sabe qué campaña trajo a cada prospecto.',
+  },
+  {
+    n: '05',
+    title: 'Manejo de la herramienta',
+    body: 'Quince años operando Meta Ads, Google Ads y TikTok Ads. Configuración de cuentas, píxeles y públicos, y seguimiento de los cambios que hacen las plataformas.',
+  },
+];
+---
+
+<BaseLayout
+  title="Agencia · Prospección digital en Meta, TikTok y Google"
+  description="Traemos clientes y prospectos calificados con pauta en Meta, TikTok y Google. Optimizaciones diarias, pruebas A/B, landings, analítica y quince años manejando la herramienta."
+  structuredData={serviceLd}
+>
+  <Hero
+    eyebrow="Agencia · Prospección digital"
+    title="Clientes y prospectos calificados para tu negocio."
+    subtitle="Compramos y optimizamos pauta en Meta, TikTok y Google. El objetivo es uno: gente con intención de compra, con nombre y teléfono, lista para que tu equipo la atienda."
+    primaryCta={{ label: 'Agenda una llamada', href: '/contacto/' }}
+    secondaryCta={{ label: 'Cómo lo logramos', href: '#como' }}
+  />
+
+  <!-- Lo que recibes -->
+  <section class="section">
+    <div class="container-x">
+      <SectionHeader
+        eyebrow="El objetivo"
+        title="Cada mes recibes tres cosas."
+        subtitle="En una hoja. Sin impresiones ni alcance."
+      />
+      <div class="tres">
+        <div class="tres-item reveal">
+          <span class="tres-k">Prospectos</span>
+          <p>Con nombre y teléfono, listos para que tu equipo los atienda.</p>
+        </div>
+        <div class="tres-item reveal">
+          <span class="tres-k">El costo</span>
+          <p>Cuánto costó cada prospecto, por canal y por campaña.</p>
+        </div>
+        <div class="tres-item reveal">
+          <span class="tres-k">El anuncio</span>
+          <p>Qué anuncio y qué página trajo a cada uno.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo lo logramos -->
+  <section class="section" id="como">
+    <div class="container-x">
+      <SectionHeader
+        eyebrow="Cómo lo logramos"
+        title="Cinco cosas que corren al mismo tiempo."
+        subtitle="Prospección digital es el servicio. Esto es lo que lo hace funcionar."
+      />
+      <div class="medios-grid">
+        {medios.map((m) => (
+          <article class="medio reveal">
+            <span class="medio-n">{m.n}</span>
+            <h3>{m.title}</h3>
+            <p>{m.body}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Optimización diaria, con foto -->
+  <section class="section opt">
+    <div class="container-x grid">
+      <figure class="opt-media reveal">
+        <img
+          src="/images/agencia-pauta.jpg"
+          alt="Persona revisando campañas de pauta digital en su computadora"
+          loading="lazy"
+          decoding="async"
+          width="1080"
+          height="720"
+        />
+      </figure>
+      <div class="opt-copy">
+        <SectionHeader
+          eyebrow="Todos los días, no cada mes"
+          title="Se mide, se apaga, se mueve."
+          subtitle="El ciclo se repite cada semana. Así la pauta rinde más con el mismo dinero."
+        />
+        <ul class="opt-list">
+          <li><strong>Presupuesto</strong> por campaña y por segmento, ajustado a diario.</li>
+          <li><strong>Anuncios</strong> que se cansan se reemplazan con material nuevo.</li>
+          <li><strong>Campañas</strong> que salen de aprendizaje y se quedan estables.</li>
+          <li><strong>Reporte mensual</strong> con el costo por prospecto de cada canal y a dónde se mueve el presupuesto.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plataformas + números -->
+  <section class="section">
+    <div class="container-x">
+      <div class="ink-card reveal">
+        <div class="ink-left">
+          <span class="eyebrow">Dónde</span>
+          <h2 class="ink-title">Meta, TikTok y Google.</h2>
+          <p class="ink-body">
+            Google para quien ya está buscando lo que vendes. Meta y TikTok para quien todavía no sabe que lo necesita. Las tres operadas a diario desde la misma mesa.
+          </p>
+          <a href="/contacto/" class="btn btn-primary btn-arrow">Agenda una llamada</a>
+        </div>
+        <div class="ink-right">
+          <span class="ink-case">Caso · desarrollo inmobiliario</span>
+          <div class="kpi">
+            <span class="kpi-n">69.33%</span>
+            <span class="kpi-l">de contacto a prospecto</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-n">55.8%</span>
+            <span class="kpi-l">de prospecto a cita</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-n">63%</span>
+            <span class="kpi-l">de cita a visita</span>
+          </div>
+          <p class="kpi-foot">Dos fraccionamientos vendidos en su totalidad.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CTASection
+    title="Revisemos tu cuenta."
+    body="Treinta minutos para ver cuánto te está costando hoy cada prospecto y de dónde pueden salir los siguientes."
+    primary={{ label: 'Agenda una llamada', href: '/contacto/' }}
+    secondary={{ label: 'Ver todos los servicios', href: '/servicios/' }}
+  />
+</BaseLayout>
+
+<style>
+  .tres {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+  .tres-item {
+    padding: 1.6rem 1.5rem;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    border-top: 3px solid var(--accent-5);
+  }
+  .tres-k {
+    display: block;
+    font-size: var(--step-2);
+    font-weight: 640;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+  }
+  .tres-item p { color: var(--text-2); font-size: 0.95rem; line-height: 1.55; }
+  @media (max-width: 760px) { .tres { grid-template-columns: 1fr; } }
+
+  .medios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+  .medio {
+    padding: 1.5rem;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s var(--ease-out);
+  }
+  .medio:hover {
+    border-color: var(--border-strong);
+    box-shadow: var(--shadow-2);
+    transform: translateY(-2px);
+  }
+  .medio-n {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--accent-7);
+    letter-spacing: 0.08em;
+  }
+  .medio h3 {
+    font-size: 1.15rem;
+    font-weight: 620;
+    letter-spacing: -0.015em;
+    margin: 0.55rem 0 0.5rem;
+  }
+  .medio p { color: var(--text-2); font-size: 0.94rem; line-height: 1.55; }
+  @media (max-width: 900px) { .medios-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 580px) { .medios-grid { grid-template-columns: 1fr; } }
+
+  .opt .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-2xl);
+    align-items: center;
+  }
+  .opt-media img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-3);
+  }
+  .opt-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.9rem; margin-top: 1.25rem; }
+  .opt-list li { padding-left: 1.5rem; position: relative; color: var(--text-2); line-height: 1.55; }
+  .opt-list li::before {
+    content: "";
+    position: absolute; left: 0; top: 0.65em;
+    width: 10px; height: 1px;
+    background: var(--accent-7);
+  }
+  .opt-list strong { color: var(--text-1); font-weight: 560; }
+  @media (max-width: 900px) {
+    .opt .grid { grid-template-columns: 1fr; }
+    .opt-media { order: 2; }
+  }
+
+  .ink-card {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--space-xl);
+    align-items: center;
+    padding: clamp(1.75rem, 4vw, 3rem);
+    border-radius: var(--radius-2xl);
+    background: var(--ink-9);
+    color: var(--text-invert);
+    position: relative;
+    overflow: hidden;
+  }
+  .ink-card::before {
+    content: "";
+    position: absolute; inset: -30%;
+    background:
+      radial-gradient(40% 50% at 20% 20%, oklch(70% 0.18 55 / 0.32), transparent 60%),
+      radial-gradient(45% 45% at 80% 80%, oklch(60% 0.2 265 / 0.3), transparent 60%);
+    filter: blur(30px);
+  }
+  .ink-left, .ink-right { position: relative; z-index: 1; }
+  .ink-title {
+    color: var(--text-invert);
+    font-size: var(--step-4);
+    font-weight: 640;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    margin-top: 0.5rem;
+  }
+  .ink-body {
+    color: oklch(85% 0.02 80);
+    line-height: 1.6;
+    margin: 0.9rem 0 1.4rem;
+    max-width: 50ch;
+  }
+  .ink-right { display: flex; flex-direction: column; gap: 0.9rem; }
+  .ink-case {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: oklch(75% 0.03 80);
+  }
+  .kpi {
+    padding: 1rem 1.2rem;
+    background: oklch(100% 0 0 / 0.05);
+    border: 1px solid oklch(100% 0 0 / 0.1);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: baseline;
+    gap: 0.9rem;
+  }
+  .kpi-n {
+    font-size: 2rem;
+    font-weight: 660;
+    letter-spacing: -0.03em;
+    color: var(--text-invert);
+    line-height: 1;
+    min-width: 5.2ch;
+  }
+  .kpi-l { font-size: 0.9rem; color: oklch(85% 0.02 80); line-height: 1.3; }
+  .kpi-foot { color: var(--text-invert); font-weight: 560; margin-top: 0.3rem; }
+  @media (max-width: 820px) { .ink-card { grid-template-columns: 1fr; } }
+</style>

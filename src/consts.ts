@@ -19,6 +19,7 @@ export const NAV = [
   { href: '/servicios/', label: 'Servicios' },
   { href: '/proceso/', label: 'Proceso' },
   { href: '/ia-offline/', label: 'IA Offline' },
+  { href: '/agencia/', label: 'Agencia' },
   { href: '/cursos/', label: 'Cursos' },
   { href: '/blog/', label: 'Blog' },
   { href: '/contacto/', label: 'Contacto' },
